@@ -921,5 +921,1132 @@
     "fen": "r1b1k2r/1p3pp1/p3pn2/2p1q1N1/8/1B2P3/PPP1Q2P/2KR3R w - - 0 19",
     "best": "Rd8+",
     "solution": "19.♜d8†! ♚e7 The point is 19...♚xd8 20.♞xf7† ♚e7 21.♞xe5+– ✓. 20.♜xh8+– ✓ The game finished with: 20...♛xg5 21.♛d2 1–0"
+  },
+  {
+    "id": 101,
+    "title": "Tal – Levin, Poti 1970",
+    "page": 48,
+    "solutionPage": 233,
+    "fen": "6k1/1pqrnp2/3p2p1/2pn2b1/P1Q3Pp/2B4P/1PP1RP2/4R1K1 w - - 0 35",
+    "best": "Qxd5",
+    "solution": "35.♛xd5! ♞xd5 The game move 35...♝f4 is of course hopeless as well (1–0, 41 moves). 36.♜e8† ♚h7 37.♜h8 mate ✓"
+  },
+  {
+    "id": 102,
+    "title": "Shmit – Tal, Riga 1971",
+    "page": 48,
+    "solutionPage": 233,
+    "fen": "6k1/1p3pp1/p7/P2n1PQ1/8/8/1r3r1P/3R3K b - - 0 33",
+    "best": "Rxh2+",
+    "solution": "33...♜xh2†! 34.♚g1 ♜bg2†! Or 34...♜hg2†. 35.♛xg2 The game went 35.♚f1 ♜xg5 0–1. 35...♜xg2† 36.♚xg2 ♞e3† 37.♚f3 ♞xd1–+ ✓"
+  },
+  {
+    "id": 103,
+    "title": "Tal – Kirov, Novi Sad 1974",
+    "page": 49,
+    "solutionPage": 234,
+    "fen": "1r4k1/2qpn1pp/p1p1pr2/2b5/2P2P2/3B4/PP4PP/R1BQ1R1K w - - 0 20",
+    "best": "Bxh7+",
+    "solution": "20.♝xh7†! 20.♛h5 ♞f5 21.g4 does not win a piece, and even loses after 21...♜h6. 20...♚xh7 21.♛h5† ♜h6 22.♛xc5± ✓ White has won a pawn, but it is only a flank pawn."
+  },
+  {
+    "id": 104,
+    "title": "Tal – Rantanen, Tallinn 1979",
+    "page": 49,
+    "solutionPage": 234,
+    "fen": "1rq1r2k/5Rbp/p2p1p1B/2p1p3/2P1P2Q/1P6/P5PP/3b2K1 w - - 0 27",
+    "best": "Bxg7+",
+    "solution": "27.♝xg7†! ♚g8 28.♝h8! ♚xf7 29.♛xf6† ♚g8 30.♛g7 mate ✓"
+  },
+  {
+    "id": 105,
+    "title": "Tal – Grigorian, Yerevan 1980",
+    "page": 49,
+    "solutionPage": 234,
+    "fen": "5bk1/p2Q1p2/q4p2/4r2p/3pr3/8/PPRRNPPP/5K2 b - - 0 31",
+    "best": "Rxe2",
+    "solution": "31...♜xe2! 32.♜xe2 d3 33.♜xe5 White resigned after 33.♜c3 dxe2† 34.♚e1 ♝b4. 33...dxc2†–+ ✓ Black gets a second queen."
+  },
+  {
+    "id": 106,
+    "title": "Meduna – Tal, Sochi 1986",
+    "page": 49,
+    "solutionPage": 234,
+    "fen": "6k1/q4pp1/4p2p/1p1r4/1PpPQ3/r1P1R1P1/4RP1P/6K1 b - - 0 31",
+    "best": "Rxc3",
+    "solution": "31...♜xc3! 32.♜xc3 ♛a1† 33.♚g2 ♛xc3–+ ✓ (0–1, 38 moves)"
+  },
+  {
+    "id": 107,
+    "title": "Tal – Conway, Boston (simul) 1988",
+    "page": 49,
+    "solutionPage": 234,
+    "fen": "r2qk2r/pp1n1ppb/2pbpn1p/4N3/2BP1P1P/6N1/PPP1Q1P1/R1B1K2R w - - 0 12",
+    "best": "Nxf7",
+    "solution": "12.♞xf7! ♚xf7 12...♛e7 and White won after 30 moves. 13.♛xe6† ♚f8 14.♛f7 mate ✓"
+  },
+  {
+    "id": 108,
+    "title": "Maus – Tal, Germany 1990",
+    "page": 49,
+    "solutionPage": 234,
+    "fen": "1r4k1/5n1p/5qp1/1p6/3Q4/1P4PP/P3rPB1/R2R2K1 b - - 0 28",
+    "best": "Re1+",
+    "solution": "28...♜e1†! 0–1 White resigned due to: 29.♚h2 29.♜xe1 ♛xd4–+ ✓ 29...♛xd4 30.♜xd4 ♜xa1–+ ✓ The game will appear again later in the book."
+  },
+  {
+    "id": 109,
+    "title": "Petrosian – Konstantinopolsky, Moscow 1947",
+    "page": 50,
+    "solutionPage": 234,
+    "fen": "r3r1k1/1p5p/p1pqn1p1/3p1p2/PP1P1P2/1Q1RP3/4B1PP/1R4K1 b - - 0 27",
+    "best": "Nxf4",
+    "solution": "27...♞xf4! 28.exf4 ♜xe2 ✓ Black is clearly better, but White managed to hold (41 moves)."
+  },
+  {
+    "id": 110,
+    "title": "Petrosian – Kasparian, Tbilisi 1949",
+    "page": 50,
+    "solutionPage": 234,
+    "fen": "3r2k1/p2r1p2/4b1p1/qPp1R2p/P1p4P/8/5PP1/Q3RBK1 w - - 0 38",
+    "best": "Bxc4",
+    "solution": "38.♝xc4!+– 38.♜xe6 fxe6 39.♝xc4? (39.♜xe6 ♚h7=) 39...♛xe1†–+ Black cannot take the bishop due to: 38...♝xc4 38...♜d6 39.♝xe6 was just hopeless (1–0, 41 moves). 39.♜e8† ♜xe8 40.♜xe8† ♚h7 41.♜h8 mate ✓"
+  },
+  {
+    "id": 111,
+    "title": "Petrosian – Geller, Moscow 1950",
+    "page": 50,
+    "solutionPage": 234,
+    "fen": "3r2k1/5qpp/pp2r3/2p2b2/nPPp1PP1/P4Q2/3N3P/R3RBK1 b - - 0 28",
+    "best": "Bxg4",
+    "solution": "28...♝xg4! 29.♛xg4 Petrosian fought on with 29.♛g3–+ but he regretted 28.g4? for sure (0–1, 38 moves). 29...♜g6–+ ✓"
+  },
+  {
+    "id": 112,
+    "title": "Poliak – Petrosian, Moscow 1951",
+    "page": 50,
+    "solutionPage": 234,
+    "fen": "6k1/1q1rbpp1/7p/1p1p1P2/1P2p1P1/P1Q5/4B2P/3R2K1 b - - 0 32",
+    "best": "d4",
+    "solution": "32...d4! 33.♜xd4 33.♛e1 d3–+ and the pawn supported by pieces is too strong. 33...♛b6 ✓ 0–1 Or 33...♛a7–+, but not 33...♝f6? 34.♜xd7!µ. If you chose a slower way to advance the pawn on the 32nd move, such as 32...♝f6 or 32...♛a7†, you also get full points.",
+    "accepted": [
+      "Bf6",
+      "Qa7+"
+    ]
+  },
+  {
+    "id": 113,
+    "title": "Petrosian – Koliakov, Moscow 1951",
+    "page": 50,
+    "solutionPage": 235,
+    "fen": "2r1b1k1/r1N2p1p/1p2p1pn/p2pP3/1b1P2P1/1P3N1P/P1R2P2/2R2BK1 w - - 0 29",
+    "best": "Nxd5",
+    "solution": "29.♞xd5! 29.♝a6?! ♜d8² 29...♜xc2 30.♞f6† Getting out of Dodge before recapturing the rook. 30...♚f8 31.♜xc2+– ✓ In addition to an extra pawn, White’s pieces are much stronger, for instance the bishop on e8 is dominated (1–0, 33 moves)."
+  },
+  {
+    "id": 114,
+    "title": "Petrosian – Barcza, Saltsjobaden 1952",
+    "page": 50,
+    "solutionPage": 235,
+    "fen": "r4rk1/2n1q2p/b1n1p1p1/pp1pPpN1/P1pP1N1P/2P3P1/1P3PB1/R2QR1K1 w - - 0 24",
+    "best": "Nfxe6",
+    "solution": "24.♞fxe6!+– There are a few alternatives with the same idea: 24.♞gxe6+– or 24.axb5 ♝xb5 25.♞gxe6+–. 24...♞xe6 25.♝xd5+– ✓ Since the c6-knight cannot retreat on account of the a8-rook, White is regaining at least the piece, with a winning position (1–0, 30 moves).",
+    "accepted": [
+      "Ngxe6",
+      "axb5"
+    ]
+  },
+  {
+    "id": 115,
+    "title": "Nei – Petrosian, Moscow 1960",
+    "page": 51,
+    "solutionPage": 235,
+    "fen": "3r1n1k/3P3p/pp3q2/2pQp3/P1P3B1/3b2R1/1P5P/6K1 w - - 0 33",
+    "best": "Qg8+",
+    "solution": "33.♛g8†! A magnet sacrifice leading to a quick mate. Black resigned, rather than face: 33...♚xg8 34.♝e6† ♚h8 35.♜g8 mate ✓"
+  },
+  {
+    "id": 116,
+    "title": "Petrosian – Spassky, Moscow (10) 1966",
+    "page": 51,
+    "solutionPage": 235,
+    "fen": "6k1/5r1p/p2N4/nppP2q1/2P5/1P2N3/PQ5P/7K w - - 0 30",
+    "best": "Qh8+",
+    "solution": "30.♛h8†! 30.♞xf7?! ♛xe3!² In the game, Black resigned. He is a piece down after: 30...♚xh8 31.♞xf7† ♚g7 32.♞xg5+– ✓"
+  },
+  {
+    "id": 117,
+    "title": "Petrosian – Tomic, Vinkovci 1970",
+    "page": 51,
+    "solutionPage": 235,
+    "fen": "Q7/2r2rpk/2p4p/7N/3PpN2/1p2P3/1K4R1/5q2 w - - 0 39",
+    "best": "Rxg7+",
+    "solution": "39.♜xg7†! 39.♛e8 eyes the pawn on e4, but wins only because White has the same rook sacrifice later. But not: 39.♞f6†?? ♜xf6–+ 39...♜xg7 40.♞f6 mate ✓",
+    "accepted": [
+      "Qe8"
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Janosevic – Petrosian, Lone Pine 1978",
+    "page": 51,
+    "solutionPage": 235,
+    "fen": "6rk/p3p2p/1p2Pp2/2p2P2/2P1nBr1/1P6/P6P/3R1R1K b - - 0 33",
+    "best": "Rg1+",
+    "solution": "33...♜g1†! White resigned due to: 34.♜xg1 ♞f2 mate ✓"
+  },
+  {
+    "id": 119,
+    "title": "Petrosian – Ivkov, Teslic 1979",
+    "page": 51,
+    "solutionPage": 235,
+    "fen": "8/pr1r3p/6p1/2p1pk2/3b2N1/1P4P1/P2R1PKP/4R3 w - - 0 35",
+    "best": "Rxd4",
+    "solution": "35.♜xd4! Black resigned as it’s mate: 35...♜xd4 36.♜xe5† ♚xg4 37.f3 mate ✓ Or 37.h3 mate."
+  },
+  {
+    "id": 120,
+    "title": "Petrosian – Ljubojevic, Niksic 1983",
+    "page": 51,
+    "solutionPage": 235,
+    "fen": "r5k1/pp1b2pp/4q3/n7/3Rp3/P7/5QPP/2B2RK1 w - - 0 26",
+    "best": "Rxe4",
+    "solution": "26.♜xe4! ♛xe4 26...♛g6+– is hopeless for Black when he has lost his only trump, the passed e-pawn (1–0, 28 moves). 27.♛f7† ♚h8 28.♛f8† ♜xf8 29.♜xf8 mate ✓"
+  },
+  {
+    "id": 121,
+    "title": "Purdy – Spassky, Antwerp 1955",
+    "page": 52,
+    "solutionPage": 235,
+    "fen": "r1bq1rk1/pp2ppbp/2n3p1/2pn4/3p1P2/NP2PN2/PBPPB1PP/3RQRK1 b - - 0 10",
+    "best": "d3",
+    "solution": "10...d3! The bishop on b2 is en prise and 11.♝xg7 dxe2–+ ✓ is an intermediate move that wins a piece."
+  },
+  {
+    "id": 122,
+    "title": "Averbakh – Spassky, Moscow 1961",
+    "page": 52,
+    "solutionPage": 235,
+    "fen": "8/4r1k1/4qp2/1p6/3R4/P1N2QPp/1PP2K1P/4r3 b - - 0 38",
+    "best": "Rf1+",
+    "solution": "38...♜f1†! Other moves are obviously also winning, but mate-in-two should be seen and played here. 39.♚xf1 ♛e1 mate ✓"
+  },
+  {
+    "id": 123,
+    "title": "Spassky – Shofman, Leningrad 1962",
+    "page": 52,
+    "solutionPage": 236,
+    "fen": "2kr3r/pbpq4/1p5p/4PpP1/P2p4/2P2Q2/2P2P2/R1B1KB1R w - - 0 20",
+    "best": "Ba6",
+    "solution": "20.♝a6! ♝xa6 Shofman played 20...c6 but was simply a piece down after 21.♝xb7†. 21.♛a8 mate ✓"
+  },
+  {
+    "id": 124,
+    "title": "Spassky – Korelov, Yerevan 1962",
+    "page": 52,
+    "solutionPage": 236,
+    "fen": "8/4r1p1/p2k1p1p/1bNp3P/3P1K2/2P2P2/6P1/1R6 w - - 0 38",
+    "best": "Nxa6",
+    "solution": "38.♞xa6! Neatly picking up a pawn due to: 38...♝xa6 39.♜b6† ♚d7 40.♜xa6+– ✓"
+  },
+  {
+    "id": 125,
+    "title": "Spassky – Vranesic, Amsterdam 1964",
+    "page": 52,
+    "solutionPage": 236,
+    "fen": "4kb1r/1br4p/p3p1p1/1p3R2/1n2p3/PNN1B3/1PP3PP/2R3K1 w - - 0 21",
+    "best": "Rxf8+",
+    "solution": "21.♜xf8†! ♜xf8 22.axb4+– ✓ The two pieces easily outshine the rook."
+  },
+  {
+    "id": 126,
+    "title": "Ivkov – Spassky, Santa Monica 1966",
+    "page": 52,
+    "solutionPage": 236,
+    "fen": "8/4k1p1/1p2pp1p/p6P/2n1PN2/4qPP1/1P4K1/3Q4 b - - 0 36",
+    "best": "Qxf4",
+    "solution": "36...♛xf4! There is a fork on e3 coming up. 37.gxf4 ♞e3† 38.♚g3 ♞xd1–+ ✓"
+  },
+  {
+    "id": 127,
+    "title": "Spassky – Korchnoi, Kiev 1968",
+    "page": 53,
+    "solutionPage": 236,
+    "fen": "8/5r1k/p3Npp1/4p3/3nP3/4QP2/PP2q1P1/1KR5 w - - 0 35",
+    "best": "Qh6+",
+    "solution": "35.♛h6†! Korchnoi did not let his opponent execute the mate: 35...♚xh6 36.♜h1 mate ✓ Or 35...♚g8 36.♜c8† ♜f8 37.♜xf8 mate."
+  },
+  {
+    "id": 128,
+    "title": "Hartoch – Spassky, Amsterdam 1970",
+    "page": 53,
+    "solutionPage": 236,
+    "fen": "3Rb3/6kp/6p1/3P1p2/3q4/Q5PP/P1r1r1B1/6RK b - - 0 32",
+    "best": "Qxg1+",
+    "solution": "Black is winning with many moves, but only one is a forced mate: 32...♛xg1† 33.♚xg1 ♜xg2† 34.♚h1 ♜h2† 35.♚g1 ♜cg2† 36.♚f1 ♝b5† 37.♚e1 ♜h1 mate ✓ Or 37...♜g1 mate."
+  },
+  {
+    "id": 129,
+    "title": "Spassky – Portisch, Geneva 1977",
+    "page": 53,
+    "solutionPage": 236,
+    "fen": "2r2nk1/p2q1pp1/1p2b2p/3p4/3P1P2/4R1P1/PP1Q3P/1B2R1K1 w - - 0 33",
+    "best": "f5",
+    "solution": "33.f5! ♝xf5 34.♜e7+– ✓ The queen can no longer defend the bishop."
+  },
+  {
+    "id": 130,
+    "title": "Spassky – Hoffmann, Lugano 1982",
+    "page": 53,
+    "solutionPage": 236,
+    "fen": "b2r4/p4Brk/1pqp1Qp1/2p2pPp/5P2/3P4/PP5P/2B1RRK1 w - - 0 30",
+    "best": "Bxg6+",
+    "solution": "It’s mate in five moves: 30.♝xg6†! 30.♜e2 is winning as well thanks to the continued threat of ♝xg6†. 30...♜xg6 31.♜e7† ♚g8 32.♛xg6† Or 32.♛f7† ♚h8 33.♛h7 mate. 32...♚f8 33.♛g7 mate ✓ Or 33.♛f7 mate.",
+    "accepted": [
+      "Re2"
+    ]
+  },
+  {
+    "id": 131,
+    "title": "Spassky – Dueckstein, Zurich 1984",
+    "page": 53,
+    "solutionPage": 236,
+    "fen": "2kn3r/pp1b4/2n1p1p1/q2pP1P1/2pN1P2/P1P3K1/2PB4/R2Q3B b - - 0 29",
+    "best": "Rxh1",
+    "solution": "29...♜xh1! Black gets two pieces for the rook after: 30.♛xh1 ♞xd4 31.cxd4 ♛xd2–+ ✓"
+  },
+  {
+    "id": 132,
+    "title": "Ribli – Spassky, Montpellier 1985",
+    "page": 53,
+    "solutionPage": 236,
+    "fen": "7k/8/7P/6K1/6Q1/6P1/7q/8 b - - 0 85",
+    "best": "Qxh6+",
+    "solution": "85...♛xh6†! 85...♛d2† is the complicated way to draw (zero points). The queen endgame with g- and h-pawns is generally drawn with the defending king in front of the pawns. It surprised the whole Swedish team when we learned this at the 2016 Olympiad in Baku. However, 85...♛d2† should lose in a practical game. First, Black has to find 86.♛f4 ♛d8† 87.♛f6† ♚h7! 88.♛xd8 with stalemate. 86.♚xh6 ✓ ½–½ Stalemate! 86.♚f5 keeps the game going, but it’s an easy draw anyway."
+  },
+  {
+    "id": 133,
+    "title": "Spassky – Santo-Roman, Montpellier 1991",
+    "page": 54,
+    "solutionPage": 236,
+    "fen": "r4rk1/pp5p/2pp4/2n3q1/2b2p1R/2N3P1/PP1QPPB1/2KR4 b - - 0 18",
+    "best": "Bxa2",
+    "solution": "18...♝xa2! White is lost due to: 19.♞xa2 ♞b3† ✓"
+  },
+  {
+    "id": 134,
+    "title": "Fischer – Bennett, USA 1957",
+    "page": 54,
+    "solutionPage": 237,
+    "fen": "2q4k/p6p/6p1/5p2/5P1P/1Bb2QP1/Pr6/3R2K1 w - - 0 38",
+    "best": "Rd8+",
+    "solution": "38.♜d8†! Deflection. But not 38.♜c1?? ♝d4†–+. 38...♛xd8 39.♛xc3† ♛f6 40.♛xf6 mate ✓"
+  },
+  {
+    "id": 135,
+    "title": "Buerger – Fischer, Milwaukee 1957",
+    "page": 54,
+    "solutionPage": 237,
+    "fen": "3r2k1/5rbp/pp3np1/3P4/1B1N1R2/8/P5PP/5RK1 b - - 0 26",
+    "best": "Nxd5",
+    "solution": "26...♞xd5! 27.♞e6 27.♜xf7 ♝xd4† 28.♚h1 ♞xb4–+ ✓ 27...♞xf4–+ White resigned after: 28.♜xf4 ♜xf4 ✓ 0–1"
+  },
+  {
+    "id": 136,
+    "title": "Ghitescu – Fischer, Leipzig (ol) 1960",
+    "page": 54,
+    "solutionPage": 237,
+    "fen": "r1bqr1k1/p1p2ppp/3b1n2/2P3B1/8/2NQ1N2/PP3PPP/R4RK1 b - - 0 14",
+    "best": "Bxh2+",
+    "solution": "14...♝xh2†! ✓ 0–1 Discovered attack."
+  },
+  {
+    "id": 137,
+    "title": "Reshevsky – Fischer, Los Angeles 1961",
+    "page": 54,
+    "solutionPage": 237,
+    "fen": "r4rk1/2p3b1/3p2qp/p1PPp3/4Rn2/P5Q1/3B1NPP/2R3K1 b - - 0 28",
+    "best": "Qxe4",
+    "solution": "28...♛xe4! 29.♞xe4 ♞e2† 30.♚h1 ♞xg3† ✓ Black should be winning with the extra exchange, but failed to convert (½–½, 57 moves)."
+  },
+  {
+    "id": 138,
+    "title": "Fischer – Purevzhav, Varna (ol) 1962",
+    "page": 54,
+    "solutionPage": 237,
+    "fen": "2rq1rk1/pp3pb1/3p2pB/n4P2/4pP2/1BNQ4/PKP3P1/3R3R w - - 0 21",
+    "best": "Bxg7",
+    "solution": "21.♝xg7! exd3 The game ended after 21...♚xg7 22.♞xe4 when either White’s attack or his extra piece would have been enough on their own. 22.f6 Or 22.♝d4+–. 22...dxc2 23.♜h8 mate ✓"
+  },
+  {
+    "id": 139,
+    "title": "Bertok – Fischer, Stockholm 1962",
+    "page": 55,
+    "solutionPage": 237,
+    "fen": "rr4k1/1q3p2/4b2p/p2n2p1/2B5/Q3P3/PP1R1PPP/3R2K1 b - - 0 24",
+    "best": "Nxe3",
+    "solution": "24...♞xe3! Black is a piece up, but there is still work to be done. Fischer decided the game on the spot. 25.♛xe3 25.♝xe6 ♛xg2 mate ✓ 25...♝xc4–+ ✓ (0–1, 31 moves)"
+  },
+  {
+    "id": 140,
+    "title": "Fischer – Fuller, Bay City 1963",
+    "page": 55,
+    "solutionPage": 237,
+    "fen": "3r1rk1/ppp1qpp1/2p1b2p/4P3/3nNQ1P/5N2/PPP2PP1/R4RK1 w - - 0 15",
+    "best": "Nxd4",
+    "solution": "White exploits Black’s last move (14...♞d4) with a simple discovered attack. 15.♞xd4 15.♞f6†? ♛xf6! and White has to play 16.♛xd4³. 15...♜xd4 16.♞f6†! ♛xf6 17.♛xd4 ✓ White has a clear advantage and the game ended abruptly after a further blunder by Black: 17...♜d8 18.♛e4 ♝d5? 19.♛xd5 1–0"
+  },
+  {
+    "id": 141,
+    "title": "Fischer – Richburg, Detroit (simul) 1964",
+    "page": 55,
+    "solutionPage": 237,
+    "fen": "2brrbk1/2q2p1p/p4np1/1ppPp3/4P3/BP2N1P1/P3QPBP/2RR2K1 w - - 0 22",
+    "best": "Bxc5",
+    "solution": "22.♝xc5! ♝xc5 The game saw 22...♛b8+–. 23.b4+– ✓ ♞d7? The only critical move, but it is simply bad: 24.bxc5 ♞xc5? 25.♛c2+–"
+  },
+  {
+    "id": 142,
+    "title": "Fischer – Byrne, New York 1965",
+    "page": 55,
+    "solutionPage": 237,
+    "fen": "r4rk1/ppp1bppp/2N2n2/7q/6b1/2P5/PP1NBPPP/R1B1QRK1 b - - 0 12",
+    "best": "Bd6",
+    "solution": "12...♝d6! Moving the threatened piece out of danger with a dangerous threat. Not 12...bxc6 13.♝xg4= or 12...♝xe2? 13.♞xe7†±. 13.h3 ♝xe2 14.♞d4 ♝xf1–+ ✓ (0–1, 36 moves)"
+  },
+  {
+    "id": 143,
+    "title": "Fischer – Gligoric, Zagreb 1970",
+    "page": 55,
+    "solutionPage": 237,
+    "fen": "r1nq1n2/3b2k1/p2p1p1R/Pp1Pp1p1/1Pp1P1P1/2P1BPN1/2BQ2K1/8 w - - 0 35",
+    "best": "Rxf6",
+    "solution": "35.♜xf6! Taking the rook loses the queen, so Black resigned. Instead if White had retreated the rook with, for example, 35.♜h3 then he would still have some work to do, although 1–0 does seem the most probable result (no points). 35...♛xf6 35...♚xf6 36.♝xg5†+– ✓ 36.♞h5†+– ✓"
+  },
+  {
+    "id": 144,
+    "title": "Reshevsky – Fischer, Palma de Mallorca 1970",
+    "page": 55,
+    "solutionPage": 238,
+    "fen": "4rbk1/3Q1ppp/3p4/3P4/5q2/B7/P5PP/5RK1 b - - 0 29",
+    "best": "Qd4+",
+    "solution": "29...♛d4†! 29...♛e3† 30.♜f2 (30.♚h1 ♛f2–+) 30...♜e7! 31.♛a4 ♜a7! will also win. 30.♚h1 30.♜f2 ♜e1 mate ✓ 30...♛f2!–+ ✓",
+    "accepted": [
+      "Qe3+"
+    ]
+  },
+  {
+    "id": 145,
+    "title": "Gligoric – Fischer, Palma de Mallorca 1970",
+    "page": 56,
+    "solutionPage": 238,
+    "fen": "r1b5/5pk1/1p1p3p/3Pq1p1/PQ2Pn2/5P2/5RPP/3R3K b - - 0 29",
+    "best": "Nd3",
+    "solution": "29...♞d3! An unexpected fork after White’s last move 29.♜f1-f2?. 30.♛xb6 30.♜xd3 ♛a1† ✓ mating. 30...♞xf2†–+ ✓ Black is a piece up and has the more active heavy pieces. White resigned a few moves later."
+  },
+  {
+    "id": 146,
+    "title": "Peresipkin – Karpov, Rostov on Don 1971",
+    "page": 56,
+    "solutionPage": 238,
+    "fen": "6rk/7p/p2Q4/1p2r3/8/4NP1q/PPP4P/5R1K b - - 0 36",
+    "best": "Qxh2+",
+    "solution": "36...♛xh2†! The only winning move. 0–1 37.♚xh2 ♜h5 mate ✓"
+  },
+  {
+    "id": 147,
+    "title": "Karpov – Franklin, Hastings 1972",
+    "page": 56,
+    "solutionPage": 238,
+    "fen": "1r2b1k1/R4nqp/4p3/1pR5/1P1P1r2/5N2/1Q2B1P1/6K1 w - - 0 35",
+    "best": "Rg5",
+    "solution": "35.♜g5! Using the fact that the knight on f7 is pinned. 35...♛xg5 35...♞xg5 36.♜xg7† ♚xg7 37.♞xg5+– ✓ and White is up too much material. 36.♞xg5 ✓ ♞xg5 37.d5 1–0"
+  },
+  {
+    "id": 148,
+    "title": "Saren – Karpov, Skopje (ol) 1972",
+    "page": 56,
+    "solutionPage": 238,
+    "fen": "2rb1qk1/1b4pp/3p4/1P2pr2/2n2PB1/2NQ2P1/P1N4P/R2R2K1 b - - 0 28",
+    "best": "Bb6+",
+    "solution": "28...♝b6†! The move order 28...♜xf4 doesn’t work as well: 29.♝e6†! ♚h8 30.♞d5µ Even worse is: 28...♞b2? 29.♛xf5± 29.♚f1 ♜xf4†! 30.gxf4 ♛xf4† ✓ 0–1 Black has a mating attack."
+  },
+  {
+    "id": 149,
+    "title": "Karpov – Kupreichik, Moscow 1976",
+    "page": 56,
+    "solutionPage": 238,
+    "fen": "8/2b2k1p/pp1P3r/2p3p1/6P1/1P2R2P/5P2/6K1 w - - 0 38",
+    "best": "Re7+",
+    "solution": "38.♜e7†! The only way to promote the pawn. And not: 38.dxc7? ♜c6µ 38...♚f8 38...♚f6 39.dxc7+– ✓ 39.dxc7+– ♜c6 40.♜d7 Karpov chose a slower way: 40.♜xh7 ♚e8 41.h4+– 40...♚e8 41.♜d8† ♚e7 42.c8=♛ ♜xc8 43.♜xc8+– ✓"
+  },
+  {
+    "id": 150,
+    "title": "Portisch – Karpov, Moscow 1977",
+    "page": 56,
+    "solutionPage": 238,
+    "fen": "r3rnk1/1N3ppp/1p6/p1Pp2q1/8/6P1/PP2PPBP/2R1Q1K1 b - - 0 20",
+    "best": "Rxe2",
+    "solution": "20...♜xe2! 21.♛xe2 ♛xc1† ✓ Black has opened White’s first rank and won a pawn, leaving him up a full exchange, and winning. The game had a quick finish: 22.♛f1 ♛d2 23.cxb6? ♜c8 0–1"
+  },
+  {
+    "id": 151,
+    "title": "Karpov – Taimanov, Leningrad 1977",
+    "page": 57,
+    "solutionPage": 238,
+    "fen": "8/6k1/1P1p2p1/3Ppn2/3q4/8/6PP/rR2QB1K b - - 0 38",
+    "best": "Ng3+",
+    "solution": "38...♞g3†! White resigned in view of 39.hxg3 ♜a8! ✓ with mate."
+  },
+  {
+    "id": 152,
+    "title": "Korchnoi – Karpov, Baguio City (17) 1978",
+    "page": 57,
+    "solutionPage": 238,
+    "fen": "8/7R/2r5/8/P3n3/8/3nk1PP/R5K1 b - - 0 39",
+    "best": "Nf3+",
+    "solution": "39...♞f3†! 0–1 Mate is coming up: 40.gxf3 ♜g6† 41.♚h1 ♞f2 mate ✓"
+  },
+  {
+    "id": 153,
+    "title": "Karpov – Geller, Moscow 1983",
+    "page": 57,
+    "solutionPage": 238,
+    "fen": "3rrk2/R4ppB/7p/1p2N1q1/nPbP1p2/2PQ1P2/6PP/4R1K1 w - - 0 31",
+    "best": "Qxc4",
+    "solution": "31.♛xc4! Black resigned instead of permitting: 31...bxc4 32.♜xf7 mate ✓"
+  },
+  {
+    "id": 154,
+    "title": "Karpov – Agdestein, Oslo 1984",
+    "page": 57,
+    "solutionPage": 239,
+    "fen": "5kr1/5p2/8/1Q1bPp2/8/P5P1/q1rBBK1P/3R4 w - - 0 32",
+    "best": "Qxd5",
+    "solution": "32.♛xd5! Move order is important here. 32.♝h6† ♚e7± 33.♜xd5? (33.♛b4† ♚d7 34.♜d2 ♜xd2 35.♝xd2 ♜g6±) 33...♜xe2†!=, or 32.♛b4†!? ♚g7 33.♛h4 ♜e8!± still with great chances against Black’s exposed king. 32...♛xd5 33.♝h6† 33.♝b4†? ♛c5†= 33...♚e7 34.♜xd5+– ✓ (1–0, 38 moves)"
+  },
+  {
+    "id": 155,
+    "title": "Karpov – Miles, Brussels 1986",
+    "page": 57,
+    "solutionPage": 239,
+    "fen": "3rrnk1/1bq2pp1/ppnppb1p/8/2P1PPQ1/1PN2N2/PB4PP/1B1R1R1K w - - 0 26",
+    "best": "Nd5",
+    "solution": "26.♞d5! 26.♞b5 is a worse variant since the queen can escape to e7, but it still gives a winning advantage: 26...♛e7 27.♝xf6 ♛xf6 28.♞xd6+– (full points) 26...♝xb2 26...exd5 27.♝xf6 ♞g6 28.♝xd8+– ✓ 27.♞xc7+– ✓ (1–0, 40 moves)",
+    "accepted": [
+      "Nb5"
+    ]
+  },
+  {
+    "id": 156,
+    "title": "Karpov – Gavrikov, Moscow 1988",
+    "page": 57,
+    "solutionPage": 239,
+    "fen": "1n3rk1/p2pQpp1/4q2p/1r6/4B3/4P1P1/P4P1P/2RR2K1 w - - 0 27",
+    "best": "Bh7+",
+    "solution": "27.♝h7†! Deflection. 27...♚xh7 28.♛xf8+– ✓ (1–0, 40 moves)"
+  },
+  {
+    "id": 157,
+    "title": "Karpov – Short, Linares (7) 1992",
+    "page": 58,
+    "solutionPage": 239,
+    "fen": "4R3/p4pk1/5qpp/1PnP4/3Q3P/6P1/r1r1BPK1/3R4 w - - 0 39",
+    "best": "Rg8+",
+    "solution": "39.♜g8†! Deflection. 39...♚xg8 40.♛xf6 ✓ (1–0, 45 moves)"
+  },
+  {
+    "id": 158,
+    "title": "Chernin – Karpov, Tilburg 1992",
+    "page": 58,
+    "solutionPage": 239,
+    "fen": "4rrk1/1p1n1pb1/2ppq1p1/p3p1Bp/P1P1P2P/2NP2P1/1P2QPK1/3R1R2 w - - 0 21",
+    "best": "Nd5",
+    "solution": "21.♞d5! Exploiting the claustrophobic queen on e6. 21...♞c5 Black’s alternatives are no better: 21...cxd5 22.cxd5+– ✓, 21...♜b8 22.♞c7+– ✓ or 21...♜c8 22.♞e7†± ✓. 22.♞c7 ♛d7 23.♞xe8± ✓ Karpov saved a draw (42 moves)."
+  },
+  {
+    "id": 159,
+    "title": "Karpov – Salov, Linares 1993",
+    "page": 58,
+    "solutionPage": 239,
+    "fen": "r3rbk1/1b3Npp/1q1p2n1/2pP4/5R2/1PN3Q1/4P1BP/5R1K w - - 0 33",
+    "best": "Qxg6",
+    "solution": "33.♛xg6! 1–0 White was winning anyway, but this is too nice to pass up. 33...hxg6 34.♜h4 And 35.♜h8 mate ✓ is unavoidable."
+  },
+  {
+    "id": 160,
+    "title": "Karpov – Van Wely, Monte Carlo 1997",
+    "page": 58,
+    "solutionPage": 239,
+    "fen": "5nk1/1b1qQpp1/p3p3/3pP1N1/3P3P/1p1B4/1P3PP1/6K1 w - - 0 30",
+    "best": "Bh7+",
+    "solution": "30.♝h7†! Deflecting the knight or king. 30...♞xh7 30...♚h8 31.♛xf8 mate ✓ 31.♛xd7+– ✓"
+  },
+  {
+    "id": 161,
+    "title": "Karpov – Lobron, Frankfurt 1997",
+    "page": 58,
+    "solutionPage": 239,
+    "fen": "4r2k/3n2bB/2p1NqQ1/2Pp4/5B2/r6P/5PP1/4R1K1 b - - 0 34",
+    "best": "Rxe6",
+    "solution": "34...♜xe6! Clearing the back rank in order to force the king to h2, so the bishop falls with check. 35.♜xe6 ♜a1† 35...♛xf4?! 36.♜e8† ♞f8 37.♛h5³ 36.♚h2 ♛xf4†–+ ✓ (0–1, 46 moves)"
+  },
+  {
+    "id": 162,
+    "title": "Karpov – Gurevich, Cap d’Agde 2000",
+    "page": 58,
+    "solutionPage": 239,
+    "fen": "2b4k/p3q2p/2p1p3/2PpPpr1/3P3Q/4P2B/3b1B1P/R6K b - - 0 37",
+    "best": "Bxe3",
+    "solution": "37...♝xe3! Using the fact that pins can sometimes become discovered attacks instead. 38.♝xe3?! 38.♝g2 ♝xf2 39.♛xf2µ 38...♜g1† 39.♜xg1 ♛xh4 40.♝g5 ♛e4†! 41.♝g2 ♛xd4 ✓ White has no time to move the bishop from g2, since the e5-pawn is hanging. After 42.♝f6† ♚g8–+ there is no good discovered check (0–1, 50 moves)."
+  },
+  {
+    "id": 163,
+    "title": "Karpov – Shirov, Bastia (rapid) 2003",
+    "page": 59,
+    "solutionPage": 239,
+    "fen": "7r/3b1pk1/2p2qp1/8/1P1bNP2/r2B4/3Q2PP/2R2R1K b - - 0 29",
+    "best": "Rxh2+",
+    "solution": "29...♜xh2† White resigned due to: 30.♚xh2 ♛h4 mate ✓"
+  },
+  {
+    "id": 164,
+    "title": "Istratescu – Karpov, Bucharest (rapid) 2005",
+    "page": 59,
+    "solutionPage": 239,
+    "fen": "1r1r4/5ppk/1p5p/2b1Pp1Q/8/q7/3B1PPP/2RR2K1 b - - 0 25",
+    "best": "Rxd2",
+    "solution": "25...♜xd2! 26.♜xd2 After the game move 26.♛h4–+ Black has simply won a piece, so White resigned in a couple of moves. 26...♛xc1†–+ ✓"
+  },
+  {
+    "id": 165,
+    "title": "Karpov – Shirov, Tallinn (rapid) 2006",
+    "page": 59,
+    "solutionPage": 240,
+    "fen": "4kr2/p1Bbpp2/1p4p1/n6p/2B1P2P/2K2P2/P2R2P1/8 w - - 0 30",
+    "best": "Bb5",
+    "solution": "30.♝b5! The X-ray mate threat wins the bishop. Black resigned instead of allowing: 30...♝xb5 31.♜d8 mate ✓"
+  },
+  {
+    "id": 166,
+    "title": "Karpov – Agrest, Tallinn (rapid) 2006",
+    "page": 59,
+    "solutionPage": 240,
+    "fen": "2n2k2/2b2pp1/2p1pnp1/2Pp2N1/3P1PP1/3BP2P/3BK3/8 w - - 0 40",
+    "best": "Bxg6",
+    "solution": "40.♝xg6! ♝xf4 40...fxg6 41.♞xe6† ♚e7 42.♞xc7+– ✓ 41.exf4 Or 41.♞xf7+–, or 41.♞xe6† fxe6 42.exf4+–. 41...fxg6 42.♞xe6†+– (1–0, 69 moves)"
+  },
+  {
+    "id": 167,
+    "title": "Karpov – Ghaem Maghami, Teheran 2009",
+    "page": 59,
+    "solutionPage": 240,
+    "fen": "r5k1/pb1p1Rpq/2n1p1Q1/1p2P3/3P2P1/P7/1P1K4/5R2 w - - 0 26",
+    "best": "Rf8+",
+    "solution": "26.♜f8†! Deflection. Worse is 26.♛xh7† ♚xh7 27.♜xd7±. 26...♜xf8 27.♜xf8† ♚xf8 28.♛xh7+– ✓ (1–0, 42 moves)"
+  },
+  {
+    "id": 168,
+    "title": "Kasparov – Antoshin, Baku 1980",
+    "page": 59,
+    "solutionPage": 240,
+    "fen": "1k1r1q1r/2p2ppp/Qp6/3b1N2/8/P5P1/1P3P1P/2R2RK1 w - - 0 22",
+    "best": "Rxc7",
+    "solution": "22.♜xc7! 22.♞d4 threatens 23.♞b5 with mate, but Black can defend after 22...♛e7 23.♞b5 c6±. 22...♚xc7 23.♛a7† ✓ 1–0 With the rook coming to c1, the attack will be deadly."
+  },
+  {
+    "id": 169,
+    "title": "Tukmakov – Kasparov, Frunze 1981",
+    "page": 60,
+    "solutionPage": 240,
+    "fen": "6k1/4qp2/1B4pp/2R1b3/P2Nb3/1P2Q3/r4PPP/6K1 b - - 0 29",
+    "best": "Qxc5",
+    "solution": "29...♛xc5! ✓ The back-rank mate threat means Black has simply won a rook, leaving him easily winning."
+  },
+  {
+    "id": 170,
+    "title": "Kasparov – Comp Mephisto, Hamburg 1985",
+    "page": 60,
+    "solutionPage": 240,
+    "fen": "R3n1k1/7p/3prppB/1p2p3/1P2P2Q/7P/5PPK/1q6 w - - 0 36",
+    "best": "Rxe8+",
+    "solution": "36.♜xe8† ♜xe8 Instead Black soon lost after 36...♚f7+–. 37.♛xf6 ✓ White is mating."
+  },
+  {
+    "id": 171,
+    "title": "Portisch – Kasparov, Linares 1990",
+    "page": 60,
+    "solutionPage": 240,
+    "fen": "2rr4/pp4kp/6p1/3nNp2/2B5/2n3P1/P2R1PKP/R7 b - - 0 27",
+    "best": "Ne3+",
+    "solution": "27...♞e3† ✓ 0–1 A discovered attack, which could also be executed with 27...♞f4†–+.",
+    "accepted": [
+      "Nf4+"
+    ]
+  },
+  {
+    "id": 172,
+    "title": "Kasparov – Wahls, Baden-Baden 1992",
+    "page": 60,
+    "solutionPage": 240,
+    "fen": "5rk1/ppr2Npp/2q1Pp2/3n4/8/6Q1/P5PP/3R1R1K w - - 0 32",
+    "best": "Rxd5",
+    "solution": "32.♜xd5! ♛xd5 33.♛xc7+– ✓ 1–0"
+  },
+  {
+    "id": 173,
+    "title": "Kasparov – Dubiel, Katowice (simul) 1993",
+    "page": 60,
+    "solutionPage": 240,
+    "fen": "r7/5kpp/2p1pq2/1bP2p2/p4Q2/5BP1/PP3P1P/4R1K1 w - - 0 32",
+    "best": "Bxc6",
+    "solution": "32.♝xc6! ♝xc6 33.♛c7† ♛e7 34.♛xc6± ✓ White is a pawn up with good winning chances."
+  },
+  {
+    "id": 174,
+    "title": "Pelletier – Kasparov, Zurich 2001",
+    "page": 60,
+    "solutionPage": 240,
+    "fen": "8/1p3pkp/pb2p1p1/8/4P2P/1N4P1/P1R1KP2/7r b - - 0 31",
+    "best": "Bxf2",
+    "solution": "31...♝xf2! Winning a second pawn due to: 32.♚xf2 ♜h2†–+ ✓"
+  },
+  {
+    "id": 175,
+    "title": "Kasparov – Shirov, Astana 2001",
+    "page": 61,
+    "solutionPage": 240,
+    "fen": "2r5/pp1b4/4p3/3pPk2/5P2/8/1K6/3R2R1 w - - 0 35",
+    "best": "Rd4",
+    "solution": "35.♜d4! ✓ 1–0 Mating. 35.♜g7 is a useless intermediate move that allows Black to defend with 35...♝e8 36.♜d4 ♝g6±."
+  },
+  {
+    "id": 176,
+    "title": "Anastasian – Khalifman, Minsk 1986",
+    "page": 61,
+    "solutionPage": 241,
+    "fen": "r2r2k1/1p1n1bpp/1pp1pp2/8/Pb1PP1P1/1BNRBP1P/1P3K2/2R5 b - - 0 22",
+    "best": "Nc5",
+    "solution": "22...♞c5! The pin allows this fork. 23.dxc5 ♜xd3µ ✓ (0–1, 36 moves)"
+  },
+  {
+    "id": 177,
+    "title": "Ehlvest – Khalifman, Rakvere 1993",
+    "page": 61,
+    "solutionPage": 241,
+    "fen": "8/1R3pbp/4p1k1/5p2/8/2N2P2/1P1r1P1P/4K3 b - - 0 32",
+    "best": "Rxb2",
+    "solution": "32...♜xb2 Picking up a pawn with a small tactic gives Black a winning endgame. 33.♜xb2 Instead, White tried to fight with 33.♞b5–+ but in the end it proved fruitless (0–1, 53 moves). 33...♝xc3†–+ ✓"
+  },
+  {
+    "id": 178,
+    "title": "Khalifman – Rashkovsky, Moscow 1995",
+    "page": 61,
+    "solutionPage": 241,
+    "fen": "5k1r/ppq3b1/8/3Pp2p/3n4/7Q/PP3PPP/3RR1K1 w - - 0 27",
+    "best": "Rxd4",
+    "solution": "White is obviously much better, but cleanest is: 27.♜xd4! Black resigned in view of: 27...exd4 28.♛f5† ♛f7 29.♛c8† ♛e8 30.♛xe8 mate ✓"
+  },
+  {
+    "id": 179,
+    "title": "Khalifman – Sosonko, St Petersburg 1997",
+    "page": 61,
+    "solutionPage": 241,
+    "fen": "r3qn1k/pp3pp1/2b1p2p/4P1BP/2B3Q1/8/PPP3P1/2K1R3 w - - 0 26",
+    "best": "Bf6",
+    "solution": "26.♝f6! The king is too exposed after: 26...gxf6 27.exf6 ✓"
+  },
+  {
+    "id": 180,
+    "title": "Ptacnikova – Khalifman, Stockholm 1997",
+    "page": 61,
+    "solutionPage": 241,
+    "fen": "3r2k1/1b3p1p/pp4p1/4PqP1/3NpP2/1P2Q2P/P6K/2R5 b - - 0 37",
+    "best": "Rxd4",
+    "solution": "37...♜xd4!–+ ✓ Black wins back the rook on c1, so he has just won a piece, and will break through easily."
+  },
+  {
+    "id": 181,
+    "title": "Khalifman – Kupreichik, Stockholm 1997",
+    "page": 62,
+    "solutionPage": 241,
+    "fen": "4r1rk/p3q2p/3p1n1Q/3P4/Pp1n1P2/3BN2R/1PPK1P2/R7 w - - 0 26",
+    "best": "Qxf6+",
+    "solution": "26.♛xf6†! Other moves take longer to win. 26...♛xf6 27.♜xh7 mate ✓"
+  },
+  {
+    "id": 182,
+    "title": "Khalifman – Gabriel, Bad Wiessee 1998",
+    "page": 62,
+    "solutionPage": 241,
+    "fen": "2kr3r/1pq3p1/p1p3Qp/P1n1p3/8/RbN1P1P1/1P2P1BP/5RK1 w - - 0 21",
+    "best": "Rxb3",
+    "solution": "21.♜xb3! Black resigned since 21...♞xb3 22.♛e6† ♚b8 23.♛xb3+– ✓ is winning, although it wouldn’t have hurt to fight on."
+  },
+  {
+    "id": 183,
+    "title": "Slobodjan – Khalifman, Germany 1999",
+    "page": 62,
+    "solutionPage": 241,
+    "fen": "2rq1rk1/1p4bp/4p1p1/p2p1bP1/P2N4/2PnB3/QP4BP/R5RK b - - 0 26",
+    "best": "Qxg5",
+    "solution": "26...♛xg5! Picking up this pawn increases the advantage considerably. 27.♝xg5 White tried to fight on with 27.♜ge1, but resigned a few moves later. 27...♞f2 mate ✓"
+  },
+  {
+    "id": 184,
+    "title": "Khalifman – Bukavshin, Moscow 2011",
+    "page": 62,
+    "solutionPage": 241,
+    "fen": "2k4r/pp3p2/1np3q1/2Q3p1/3R4/1P2P1P1/P4PB1/6K1 w - - 0 24",
+    "best": "Bh3+",
+    "solution": "24.♝h3†! ✓ 1–0 If the king moves, 25.♛e5† picks up the rook on h8 (and mates). If the bishop is taken then 25.♛f8† mates. And finally, anything put in the way will just be taken. Not 24.♜d6? ♛b1† 25.♝f1 ♛h7 26.♝g2 ♛b1†=."
+  },
+  {
+    "id": 185,
+    "title": "Kramnik – Reinderman, Wijk aan Zee (blitz) 1999",
+    "page": 62,
+    "solutionPage": 242,
+    "fen": "r1b2rk1/p1q2n1p/6p1/2Ppp3/8/2Q2NPP/P4PB1/1R3RK1 w - - 0 24",
+    "best": "Nxe5",
+    "solution": "24.♞xe5! ♞xe5 25.♝xd5†+– ✓ Winning the rook on a8."
+  },
+  {
+    "id": 186,
+    "title": "Kramnik – Bacrot, Moscow (blitz) 2007",
+    "page": 62,
+    "solutionPage": 242,
+    "fen": "1r6/RP5p/P1kp4/2n2p2/8/4PKP1/5P1P/8 w - - 0 38",
+    "best": "Ra8",
+    "solution": "38.♜a8! ♚c7 38...♞xa6 39.♜xa6† leaves White with an easily winning endgame. 39.a7 ♜xb7 40.♜c8†! ✓ 1–0 The pawn promotes."
+  },
+  {
+    "id": 187,
+    "title": "Kramnik – Aronian, Moscow (blitz) 2009",
+    "page": 63,
+    "solutionPage": 242,
+    "fen": "r2qk2r/3bb1pp/5p2/1p1Q4/1pNP4/4P3/PB4PP/R4RK1 w - - 0 20",
+    "best": "Ne5",
+    "solution": "The knight seems to be forced back, but can instead go forward to seemingly protected squares. 20.♞e5! ♜f8 (20...fxe5? 21.♛f7 mate) 21.♞xd7!+– ✓ Black can’t take back since it would leave the rook on a8 unprotected (1–0, 23 moves)."
+  },
+  {
+    "id": 188,
+    "title": "Kramnik – Giri, Leuven (blitz) 2016",
+    "page": 63,
+    "solutionPage": 242,
+    "fen": "r3k1r1/p4p1p/3bpBp1/3p1b2/5P2/3BP2P/PP4P1/1K1R3R w - - 0 20",
+    "best": "e4",
+    "solution": "20.e4! The bishop on d6 becomes exposed. 20...♝xe4 20...dxe4 21.♝b5† ♚f8 22.♜xd6+– ✓ 21.♝xe4+– ✓"
+  },
+  {
+    "id": 189,
+    "title": "Anand – Lobron, Dortmund 1996",
+    "page": 63,
+    "solutionPage": 242,
+    "fen": "4r2k/6b1/8/p2R3p/1pP1p1Nq/8/PP3P1P/3Q3K w - - 0 36",
+    "best": "Nf6",
+    "solution": "36.♞f6! 1–0 With winning threats on h5. But not 36.♞e3?! ♝e5±. 36...♛xf6 36...♝xf6 37.♜xh5†+– 37.♛xh5† ♚g8 38.♛xe8†+– ✓"
+  },
+  {
+    "id": 190,
+    "title": "Anand – Ponomariov, Mainz 2002",
+    "page": 63,
+    "solutionPage": 242,
+    "fen": "2r4k/2q4p/p2bPp2/1p6/6QP/3B4/PPP5/1K4R1 w - - 0 38",
+    "best": "e7",
+    "solution": "38.e7! ✓ 1–0 The only defence against 39.♛g7 mate leaves the rook on c8 undefended."
+  },
+  {
+    "id": 191,
+    "title": "Anand – Charbonneau, Calvia (ol) 2004",
+    "page": 63,
+    "solutionPage": 242,
+    "fen": "3n4/2p2pk1/3r2p1/6Np/1P1q3P/4QR2/5PP1/6K1 w - - 0 34",
+    "best": "Rxf7+",
+    "solution": "34.♜xf7†! 1–0 The variation goes: 34...♞xf7 35.♞e6† ♜xe6 36.♛xd4†+– ✓"
+  },
+  {
+    "id": 192,
+    "title": "Carlsen – Anand, Reykjavik (blitz) 2006",
+    "page": 63,
+    "solutionPage": 242,
+    "fen": "r1q2rk1/3bpp1p/3p2p1/3P4/Pnn1P3/2N2NP1/1R1Q1PB1/4R1K1 w - - 0 25",
+    "best": "Qh6",
+    "solution": "25.♛h6! White removes the queen from danger with a mating threat, leaving the knight on b4 to face the gallows. 25...f6 25...♞xb2 26.♞g5+– ✓ with mate. 26.♜xb4+– ✓"
+  },
+  {
+    "id": 193,
+    "title": "Skomorokhin – Anand, Bastia 2014",
+    "page": 64,
+    "solutionPage": 242,
+    "fen": "2r2rk1/p4ppp/1p6/2b5/5Pn1/1Q2PR1P/P5P1/R1B1qBK1 b - - 0 22",
+    "best": "Nxe3",
+    "solution": "22...♞xe3! ✓ 22...♝xe3†? 23.♝xe3 wins for White. 23.♜xe3 Other moves are no better: 23.♝xe3 ♛xa1–+ or 23...♝xe3† 24.♛xe3 ♛xa1–+. White is so tied up that basically any move wins by eventually bringing one rook into the action. 23...♜fe8 0–1"
+  },
+  {
+    "id": 194,
+    "title": "Anand – Hammer, Stavanger 2015",
+    "page": 64,
+    "solutionPage": 243,
+    "fen": "5r1k/2p5/5qp1/1Pb1p2p/4B2P/3P2P1/4QPK1/5R2 w - - 0 34",
+    "best": "Bxg6",
+    "solution": "34.♝xg6! Winning two more pawns, bringing the total to an overwhelming three. 34...♛xg6 35.♛xe5† ♚g8 36.♛xc5 ✓1–0"
+  },
+  {
+    "id": 195,
+    "title": "Ponomariov – Conquest, Torshavn 2000",
+    "page": 64,
+    "solutionPage": 243,
+    "fen": "2kB2r1/p3R3/q1p3r1/bp2Qp2/2PP3p/1P4P1/P4P2/5K2 w - - 0 37",
+    "best": "Rc7+",
+    "solution": "37.♜c7†! 37.♛xf5† ♚b8 38.♝xa5 ♚a8!÷ 37...♚b8 37...♚xd8 38.♛e7 mate ✓ or 37...♝xc7 38.♛xc7 mate ✓. 38.♜xc6† ✓ 1–0"
+  },
+  {
+    "id": 196,
+    "title": "Ponomariov – Bareev, Moscow (4) 2001",
+    "page": 64,
+    "solutionPage": 243,
+    "fen": "1r3k2/2p3Rp/2b5/p1Pp2p1/P2B1pq1/2PB2P1/7P/5RK1 w - - 0 34",
+    "best": "Rxf4+",
+    "solution": "34.♜xf4†! ✓ 1–0 Winning the queen. 34.♝xh7 keeps the threat of ♜xf4†, but Black can fight on with 34...♛h3±. 34.♜xh7 allows 34...♜b2!=."
+  },
+  {
+    "id": 197,
+    "title": "Grachev – Ponomariov, Moscow (blitz) 2010",
+    "page": 64,
+    "solutionPage": 243,
+    "fen": "6k1/5rpp/4Qn2/3p4/1q1P4/1p2P2P/6P1/3B1RK1 w - - 0 37",
+    "best": "Bh5",
+    "solution": "37.♝h5! Exploiting all the pins! 37.♜xf6!? gxf6 38.♝h5 ♛b7 39.♝xf7† ♛xf7 40.♛b6± gives Black good drawing chances in a queen ending a pawn down. 37...g6 37...♞xh5 38.♛xf7† ✓ ♚h8 39.♛e8† ♛f8 40.♜xf8 mate or 37...♛f8 38.♝xf7†+–. 38.♜xf6 ✓ Or 38.♝xg6 hxg6 39.♜xf6+–. In the game, Black resigned in a few moves: 38...♛b7 39.♝d1 b2 40.♛e8† ♚g7 41.♛xf7† 1–0"
+  },
+  {
+    "id": 198,
+    "title": "Ponomariov – Ivanchuk, Khanty-Mansiysk (2) 2011",
+    "page": 64,
+    "solutionPage": 243,
+    "fen": "6rk/7p/8/1p3R2/pN6/P1n2B1P/4brPK/4R3 b - - 0 37",
+    "best": "Bxf3",
+    "solution": "37...♝xf3! Winning the g2-pawn and an exchange. 37...♜gxg2† 38.♝xg2 ♜xf5 is too kind: 39.♜c1³ 38.♜xf3 ♜gxg2† 39.♚h1 ♜h2† 40.♚g1 ♞e2† ✓ 0–1"
+  },
+  {
+    "id": 199,
+    "title": "Ponomariov – Rublevsky, Khanty-Mansiysk (blitz) 2013",
+    "page": 65,
+    "solutionPage": 243,
+    "fen": "2r3k1/p2b2pp/1pqr4/2p1R3/4P3/P1Q3PP/1P4BK/3R4 w - - 0 31",
+    "best": "Re7",
+    "solution": "31.♜e7!+– ✓ Threatening mate, and both defences end up losing the bishop. 31...♜d4 31...♜g6 32.♜dxd7+– 32.♜xd4 cxd4 33.♛xd4 1–0 Double attack."
+  },
+  {
+    "id": 200,
+    "title": "Kasimdzhanov – Kaiumov, Tashkent 1993",
+    "page": 65,
+    "solutionPage": 243,
+    "fen": "r3r1k1/p2q1pbp/6p1/3Q2B1/8/5P2/PP4PP/R2R2K1 b - - 0 19",
+    "best": "Re1+",
+    "solution": "19...♜e1†! Deflection. 20.♜xe1 20.♚f2 ♛xd5 21.♜xd5 ♜xa1–+ ✓ 20...♛xd5–+ ✓ 0–1"
+  },
+  {
+    "id": 201,
+    "title": "Kasimdzhanov – Grinshpun, Tashkent 1993",
+    "page": 65,
+    "solutionPage": 244,
+    "fen": "3r2k1/pp4qn/3p1ppQ/2pPp3/4P1N1/1P2P2R/1PP3PP/6K1 w - - 0 33",
+    "best": "Qxh7+",
+    "solution": "33.♛xh7† ♛xh7 34.♞xf6†+– ✓ 1–0 White wins a piece."
+  },
+  {
+    "id": 202,
+    "title": "Matikozian – Kasimdzhanov, Szeged 1994",
+    "page": 65,
+    "solutionPage": 244,
+    "fen": "4r2k/p4rp1/1pb3qp/3NB3/2P1Q2n/1P1R4/1P4PP/4R1K1 b - - 0 29",
+    "best": "Rxe5",
+    "solution": "29...♜xe5! The white queen is doubly pinned and is needed to protect g2. 30.♛xh4 30.♛xe5 ♛xg2 mate ✓ (or 30...♛xd3–+), and 30.♛xg6 ♜xe1 mate ✓ (or 30...♞xg6–+). 30...♜xe1† Or 30...♛xd3–+. 31.♛xe1 ♛xd3 ✓ 0–1"
+  },
+  {
+    "id": 203,
+    "title": "Kasimdzhanov – Kalandar Khaled, Macau 1996",
+    "page": 65,
+    "solutionPage": 244,
+    "fen": "2b3k1/r2r1pp1/p3p2p/1pq1P3/4B2Q/2P5/P4PPP/3RR1K1 w - - 0 23",
+    "best": "Qd8+",
+    "solution": "23.♛d8†! An X-ray/reloader theme supported by the strongly-placed bishop on e4. 23...♜xd8 23...♛f8 24.♝h7†+– ✓ 24.♜xd8† ♛f8 25.♝h7†! Or 25.♜ed1 ♜c7 26.♝h7†±. 25...♚xh7 26.♜xf8± ✓ (1–0, 30 moves)"
+  },
+  {
+    "id": 204,
+    "title": "Kasimdzhanov – Al Modiahki, Teheran 1998",
+    "page": 65,
+    "solutionPage": 244,
+    "fen": "2r5/R2b1pk1/3q1bpp/1p1Pp3/4P3/3P3P/1Q1NBPP1/6K1 w - - 0 25",
+    "best": "Rxd7",
+    "solution": "25.♜xd7! 1–0 Winning another pawn and exchanging some pieces. Too kind is 25.♝g4 ♝xg4 26.hxg4±. 25...♛xd7 26.♝g4 ♛d8 27.♝xc8 ♛xc8 28.♛xb5+– ✓"
+  },
+  {
+    "id": 205,
+    "title": "Kasimdzhanov – Golubev, Germany 2002",
+    "page": 66,
+    "solutionPage": 244,
+    "fen": "r6k/7p/1Qp2rpq/p3p3/2B1P3/2B2P1n/P5PK/1R6 w - - 0 37",
+    "best": "Qb8+",
+    "solution": "37.♛b8†! The breathing hole on g7 is not enough, neither is either of the two possible blocks on f8. 37.♝xe5? ♞g5† 38.♚g1 (38.♚g3 ♞xe4† 39.fxe4 ♛g5†–+) 38...♞xf3†–+ 37...♜xb8 38.♜xb8† ♚g7 38...♜f8 39.♝xe5† (39.♜xf8† ♛xf8 40.♝xe5†+–) 39...♛g7 40.♜xf8 mate ✓ 38...♛f8 39.♜xf8† ♜xf8 40.♝xe5† ♜f6 41.♝xf6 mate ✓ 39.♜g8 mate ✓"
+  },
+  {
+    "id": 206,
+    "title": "Kasimdzhanov – Volokitin, Germany 2003",
+    "page": 66,
+    "solutionPage": 244,
+    "fen": "6rk/p6n/3p4/2pPb2q/4N3/P2BQPp1/6K1/7R b - - 0 33",
+    "best": "Qxh1+",
+    "solution": "33...♛xh1†! Forcing a winning endgame. Not 33...♛h2† 34.♜xh2 gxh2† 35.♚h1 ♜g1† 36.♛xg1 hxg1=♛† 37.♚xg1³. 34.♚xh1 g2† 35.♚g1 ♝d4 ✓ With his material advantage and dangerous passed pawn, Black is winning. The game ended swiftly: 36.♛xd4† cxd4 37.♞xd6 ♞g5 0–1"
+  },
+  {
+    "id": 207,
+    "title": "Kasimdzhanov – Mamedyarov, Baku 2005",
+    "page": 66,
+    "solutionPage": 244,
+    "fen": "5rk1/p4qp1/2p4p/1p2Pn2/2pP2Q1/2P4P/P2B3K/5R2 b - - 0 28",
+    "best": "Ne3",
+    "solution": "28...♞e3! 28...b4?!µ 29.♝xe3 29.♜xf7 ♞xg4†–+ ✓ 29...♛xf1–+ ✓ (0–1, 34 moves)"
+  },
+  {
+    "id": 208,
+    "title": "Karjakin – Kasimdzhanov. Tashkent 2014",
+    "page": 66,
+    "solutionPage": 244,
+    "fen": "1r3qbk/1p2rpp1/p1p2n1p/PnN1NP2/1P2PQ2/3P1B1P/7K/1R4R1 w - - 0 38",
+    "best": "Ne6",
+    "solution": "38.♞e6!+– White is clearly better after other moves, but this finishes the game. 38...fxe6 The game try 38...g5 is plain hopeless; the game continued 39.♞xf8 (39.fxg6 and other moves are winning as well) 39...gxf4 40.♞fg6†! fxg6 41.♞xg6† and Black resigned. No better is 38...♛c8 39.♜xg7 ✓ with mate. 39.♞g6† ♚h7 40.♞xf8†+– ✓"
+  },
+  {
+    "id": 209,
+    "title": "Timman – Topalov, Sarajevo 1999",
+    "page": 66,
+    "solutionPage": 245,
+    "fen": "4r1k1/2BR3p/8/5Rp1/4n1K1/4P1P1/1P2P2P/5r2 b - - 0 36",
+    "best": "h5+",
+    "solution": "36...h5†! Deflecting the king from the defence of the rook. 36...♞f6†? 37.♜xf6 ♜xf6 and all the pawns make up for the exchange. 37.♚xh5 ♜xf5 ✓ 0–1"
+  },
+  {
+    "id": 210,
+    "title": "Topalov – Illescas, Cala Galdana 1999",
+    "page": 66,
+    "solutionPage": 245,
+    "fen": "4rrk1/p2pB1pp/2p5/2P1R3/3QN3/Pq2n3/1P4PP/2KR4 w - - 0 22",
+    "best": "Nf6+",
+    "solution": "22.♞f6†! ✓ 1–0 Getting rid of the pesky knight on e3 with tempo, leaving White totally winning."
+  },
+  {
+    "id": 211,
+    "title": "Topalov – Naiditsch, Dortmund 2005",
+    "page": 67,
+    "solutionPage": 245,
+    "fen": "1n3q1k/r2r3p/p3Q3/1p6/8/2P3R1/P4PPP/4R1K1 w - - 0 27",
+    "best": "Qf6+",
+    "solution": "27.♛f6†! Black resigned. 27...♛xf6 28.♜e8† ♛f8 29.♜xf8 mate ✓"
+  },
+  {
+    "id": 212,
+    "title": "Kamsky – Topalov, Nice (blindfold) 2009",
+    "page": 67,
+    "solutionPage": 245,
+    "fen": "1qr1r1k1/2b2ppp/Bpb1p3/4n3/P7/2N1BP2/1PP3PP/3RR1QK b - - 0 32",
+    "best": "Nxf3",
+    "solution": "32...♞xf3! 33.gxf3 ♝xf3† ✓ 0–1 Winning the queen."
+  },
+  {
+    "id": 213,
+    "title": "Sokolov – Carlsen, Hoogeveen 2004",
+    "page": 67,
+    "solutionPage": 245,
+    "fen": "2rb2k1/5pp1/2p1pn1p/2P5/1N1Pp3/4P1BP/5PP1/1R4K1 w - - 0 33",
+    "best": "Nxc6",
+    "solution": "White wins a pawn by exploiting the potential pin on the eighth rank, either by: 33.♞xc6! ♜xc6 34.♜b8 ♚h7 35.♜xd8+– ✓ 1–0 Or the almost equally good 33.♜a1, threatening ♜a1-a6, so 33...♞d5 34.♞xc6 with the same theme but having given away ...♞f6-d5.",
+    "accepted": [
+      "Ra1"
+    ]
+  },
+  {
+    "id": 214,
+    "title": "Kamsky – Carlsen, Khanty-Mansiysk (2) 2005",
+    "page": 67,
+    "solutionPage": 245,
+    "fen": "5r1k/q3bQpp/2B5/1P2p3/4P3/p1P5/5PPP/5RK1 w - - 0 31",
+    "best": "b6",
+    "solution": "31.b6! 1–0 The pawn queens after 31...♜xf7 32.bxa7+– ✓ and the threat on the rook leaves White a piece up after 31...♛xb6 32.♛xe7 ✓."
+  },
+  {
+    "id": 215,
+    "title": "Stefansson – Carlsen, Reykjavik (blitz) 2006",
+    "page": 67,
+    "solutionPage": 245,
+    "fen": "2r3k1/4bpp1/4pn1p/1p6/q1r5/2BR1BP1/PQ2PPKP/3R4 b - - 0 24",
+    "best": "Rxc3",
+    "solution": "24...♜xc3 0–1 The rook on d3 is overloaded: 25.♜xc3 ♜xc3 26.♛xc3 ♛xd1–+ ✓"
+  },
+  {
+    "id": 216,
+    "title": "Erenburg – Carlsen, Reykjavik (blitz) 2006",
+    "page": 67,
+    "solutionPage": 245,
+    "fen": "4r1k1/5p2/p5pp/P1p2q2/3Nr3/3Q4/5PPP/1RR3K1 b - - 0 34",
+    "best": "Re1+",
+    "solution": "34...♜e1† A discovered attack. 35.♜xe1 ♜xe1† 36.♜xe1 ♛xd3–+ ✓"
+  },
+  {
+    "id": 217,
+    "title": "Todorovic – Carlsen, Internet 2006",
+    "page": 68,
+    "solutionPage": 245,
+    "fen": "2r3k1/5p2/p3bBp1/1p5p/4P3/1P4qP/P5P1/1B1RR2K b - - 0 35",
+    "best": "Bxh3",
+    "solution": "35...♝xh3! 0–1 Black is up too much material after 36.gxh3 ♛xh3† 37.♚g1 ♛g3† 38.♚h1 ♛f3† 39.♚g1 ♛xf6 ✓."
+  },
+  {
+    "id": 218,
+    "title": "Carlsen – Fressinet, Cap d’Agde 2006",
+    "page": 68,
+    "solutionPage": 245,
+    "fen": "1r5k/6pp/2p1r3/1R1p4/pn1P1q2/3Q1P2/PP3BPP/3R2K1 w - - 0 27",
+    "best": "Qf5",
+    "solution": "27.♛f5! ✓ 1–0 Black is back-rank mated or loses the rook on e6."
+  },
+  {
+    "id": 219,
+    "title": "Ivanchuk – Carlsen, Monte Carlo (blindfold) 2011",
+    "page": 68,
+    "solutionPage": 246,
+    "fen": "r2r2k1/1bqp1ppp/ppnbpn2/8/2PNP3/P1N1BP2/1P2B1PP/2RQ1R1K w - - 0 14",
+    "best": "Ndb5",
+    "solution": "14.♞db5 ✓ 1–0 Winning a pawn, with the bishop pair and d6-square, gives a decisive advantage. Somewhat weaker is winning the b6-pawn with: 14.♞cb5 ♛b8 15.♞xd6 ♛xd6 16.♞xc6 ♛xc6 17.♛d4+–",
+    "accepted": [
+      "Ncb5"
+    ]
+  },
+  {
+    "id": 220,
+    "title": "Caruana – Carlsen, Shamkir 2014",
+    "page": 68,
+    "solutionPage": 246,
+    "fen": "2k1r3/p1pbbpp1/1p5p/2pNP3/2P3P1/1P3PBP/P5K1/3R4 w - - 0 25",
+    "best": "Nxc7",
+    "solution": "25.♞xc7! ♚xc7? Instead the game saw 25...♜d8 26.♞d5± when White had simply won a pawn, also stabilizing the knight on d5. 26.e6†+– ✓ White’s rook will penetrate to the seventh rank with devastating effect."
+  },
+  {
+    "id": 221,
+    "title": "Carlsen – Radjabov, Wijk aan Zee 2015",
+    "page": 68,
+    "solutionPage": 246,
+    "fen": "4r1qk/2p4n/1b3pQB/p1p5/2P1P3/1P1R3P/P5P1/6K1 w - - 0 35",
+    "best": "Bg7+",
+    "solution": "35.♝g7†! ♛xg7 36.♛xe8† ✓ With a winning advantage due to the two pawns, Black’s exposed king and the pawn-like bishop on b6. You don’t have to see any further."
+  },
+  {
+    "id": 222,
+    "title": "Carlsen – Karjakin, New York (rapid 4) 2016",
+    "page": 68,
+    "solutionPage": 246,
+    "fen": "2R5/4bppk/1p1p4/5R1P/4PQ2/5P2/r4q1P/7K w - - 0 50",
+    "best": "Qh6+",
+    "solution": "50.♛h6† ✓ 1–0 What a way to finish a World Championship! It’s mate in one however Black takes back."
   }
 ]
