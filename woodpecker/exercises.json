@@ -88,5 +88,838 @@
     "fen": "2b5/4Q1pp/pp3n1k/3p3q/P2P1P2/BP1B2P1/7P/6K1 w - - 0 34",
     "best": "Qxf6+",
     "solution": "34.♛xf6†! Black resigned due to: 34...gxf6 35.♝f8 mate ✓"
+  },
+  {
+    "id": 11,
+    "title": "Steinitz – Meitner, Vienna 1882",
+    "page": 33,
+    "solutionPage": 224,
+    "fen": "rn1qk1nr/ppp2ppp/8/2b1p3/2B1P1b1/5N2/PPPP2PP/RNBQK2R w - - 0 1",
+    "best": null,
+    "solution": "34.♝e4! The only drawing move, and easy to find, as Black’s mate threat means White has no other sensible try. 34.♜g1?? loses to everything, but is mated most swiftly by 34...♛xg2†!. 34...♛xe4 Obviously not 34...♜xe4?? 35.♛f8 mate. 35.♝f6† ♝xf6 36.♛xf6† ✓ ½–½ White has a perpetual on f6 and f7.",
+    "sourceSolutionTitle": "George Mackenzie – Wilhelm Steinitz, Vienna 1882",
+    "sourceWarning": "Il diagramma n. 11 (Steinitz–Meitner, Vienna 1882) e la soluzione n. 11 (Mackenzie–Steinitz, Vienna 1882) non coincidono nel PDF allegato. La mossa Be4 della soluzione non è legale nel diagramma. Non è possibile valutare automaticamente questo esercizio sulla base del libro."
+  },
+  {
+    "id": 12,
+    "title": "Blackburne – Steinitz, London 1883",
+    "page": 33,
+    "solutionPage": 225,
+    "fen": "r1n5/pp2q1kp/2ppr1p1/4p1Q1/8/2N4R/PPP3PP/5RK1 w - - 0 25",
+    "best": "Qh6+",
+    "solution": "25.♛h6†! ♚g8 26.♜f8†! ♛xf8 27.♛xh7 mate ✓"
+  },
+  {
+    "id": 13,
+    "title": "Gunsberg – Steinitz, New York (2) 1890",
+    "page": 34,
+    "solutionPage": 225,
+    "fen": "4rrk1/ppp3pp/3p2n1/3Ppqb1/nPP5/6P1/P1NBQP1P/2R1NRK1 b - - 0 18",
+    "best": "Nc3",
+    "solution": "18...♞c3! The queen can’t move and keep the bishop on d2 defended, and 19.♝xc3 ♝xc1–+ ✓ lost an exchange (0–1, 39 moves)."
+  },
+  {
+    "id": 14,
+    "title": "Steinitz – Chigorin, Havana (8) 1892",
+    "page": 34,
+    "solutionPage": 225,
+    "fen": "2kr3r/p4pp1/2p4p/4p3/2n4q/1NPPnP1P/PP2Q2P/R1K2B1R b - - 0 20",
+    "best": "Rxd3",
+    "solution": "20...♜xd3! Breaking open the king’s position to close out the game. 21.♝g2 Or 21.♛xd3 ♛e1† ✓ with mate on the next move. 21...♜hd8 There is nothing White can do against the threats to penetrate on d1 or d2. The game ended after: 22.a4 ♜d1† 23.♜xd1 ♜xd1† 24.♛xd1 ♞xd1 0–1"
+  },
+  {
+    "id": 15,
+    "title": "Steinitz – Van Foreest, Haarlem (simul) 1896",
+    "page": 34,
+    "solutionPage": 225,
+    "fen": "6k1/5pp1/p1n1r2p/2NQ4/1P1p4/P6P/1B1bqPP1/5RK1 b - - 0 38",
+    "best": "Qxf1+",
+    "solution": "38...♛xf1†! ✓Steinitz’s previous move, 38.♛c4-d5, was a grave blunder. 39.♚xf1 ♜e1 mate"
+  },
+  {
+    "id": 16,
+    "title": "Steinitz – Reyne, Haarlem (simul) 1896",
+    "page": 34,
+    "solutionPage": 225,
+    "fen": "r1bqk1nr/pppp3p/2n2p2/b5p1/2BPPp1P/2P2N2/P5P1/RNBQK2R w - - 0 9",
+    "best": "Nxg5",
+    "solution": "9.♞xg5! Not recapturing would be equivalent to resignation, but Black is mated if he takes the knight: 9...fxg5 9...♛e7+– and White won after 26 moves. 10.♛h5† ✓ ♚e7 There are several ways to mate or pick up material. The quickest mate is: 11.♛f7† ♚d6 12.e5† ♞xe5 13.dxe5† ♚xe5 14.♛d5† ♚f6 15.♛xg5 mate"
+  },
+  {
+    "id": 17,
+    "title": "Steinitz – Falk, Moscow 1896",
+    "page": 34,
+    "solutionPage": 225,
+    "fen": "2kr1bnr/p1ppqp1p/bpn5/1N4p1/P2PPp2/5N2/1PP2KPP/R1BQ1B1R w - - 0 10",
+    "best": "Nxa7+",
+    "solution": "10.♞xa7†! White wins an important pawn after: 10...♞xa7 11.♝xa6† ✓ (1–0, 25 moves)"
+  },
+  {
+    "id": 18,
+    "title": "Steinitz – Enderle, Haarlem (simul) 1896",
+    "page": 34,
+    "solutionPage": 225,
+    "fen": "rn1qk1nr/ppp2ppp/8/2b1p3/2B1P1b1/5N2/PPPP2PP/RNBQK2R w - - 0 6",
+    "best": "Bxf7+",
+    "solution": "6.♝xf7†! Not the only time Steinitz executed this combination. White wins two pawns after: 6...♚xf7 7.♞xe5†+– ✓"
+  },
+  {
+    "id": 19,
+    "title": "Showalter – Steinitz, Vienna 1898",
+    "page": 35,
+    "solutionPage": 225,
+    "fen": "1k2r3/2p3p1/p4p2/1p3q1p/1n6/PQ2P3/1P2B2P/2KR4 b - - 0 27",
+    "best": "Rxe3",
+    "solution": "Black is two pawns up, but that doesn’t stop him from being precise: 27...♜xe3! 28.♛xb4 28.♛xe3 ♛c2 mate ✓ 28...♜xe2–+ ✓ White resigned five moves later."
+  },
+  {
+    "id": 20,
+    "title": "Lasker – McBride, USA (simul) 1902",
+    "page": 35,
+    "solutionPage": 225,
+    "fen": "r1bqkbnr/pppp3p/2n2p2/6p1/2BPPp2/5N2/PPP3PP/RNBQK2R w - - 0 6",
+    "best": "Nxg5",
+    "solution": "6.♞xg5! Black cannot take back: 6...fxg5 Black instead allowed a forced mate after 6...h6. 7.♛h5† ✓ ♚e7 8.♛f7† ♚d6 And for instance: 9.e5† ♞xe5 10.♛d5† ♚e7 11.♛xe5 mate"
+  },
+  {
+    "id": 21,
+    "title": "Lasker – Witchard, Gloucester (simul) 1908",
+    "page": 35,
+    "solutionPage": 226,
+    "fen": "rnbqkbnr/pppp3p/5p2/6p1/4Pp1P/5N2/PPPP2P1/RNBQKB1R w - - 0 5",
+    "best": "Nxg5",
+    "solution": "5.♞xg5! fxg5 6.♛h5† ♚e7 7.♛xg5† ✓ ♚e8 8.♛h5†! Imprecise is 8.♛e5†?! ♛e7 9.♛xh8 ♛xe4†+– with some slight counterplay. 8...♚e7 9.♛e5†+– White picks up the rook on h8."
+  },
+  {
+    "id": 22,
+    "title": "Hartlaub – Lasker, Germany 1908",
+    "page": 35,
+    "solutionPage": 226,
+    "fen": "rnbqkb1r/pp1p2pp/2p2p2/4p3/2B5/2P2N2/PPP2PPP/R1BQ1RK1 w - - 0 7",
+    "best": "Nxe5",
+    "solution": "7.♞xe5! A surprisingly common theme in Lasker’s games. 7...d5 7...fxe5 8.♛h5† g6 (8...♚e7 9.♛xe5 mate) 9.♛xe5† ♛e7 10.♛xh8+– ✓ 8.♛h5† Or just as good is: 8.♜e1 fxe5 9.♜xe5† ♚d7 10.♝g5!+– 8...g6 One source gives this game as played in New York 1911, with 8...♚e7 9.♞f7? ♛e8? 0–1 (??) as the final moves, none of which makes any sense. 9.♞xg6 hxg6 10.♛xh8 ✓ Or 10.♜e1† first. 10...dxc4 There are many ways to win and you don’t have to decide in advance. Easiest is: 11.♜e1† ♚f7 12.♝h6+–"
+  },
+  {
+    "id": 23,
+    "title": "Lasker – Janowski, Berlin (1) 1910",
+    "page": 35,
+    "solutionPage": 226,
+    "fen": "2r3k1/p3qppp/2pr4/Q2b4/1P2p3/4P3/P3BPPP/2RR2K1 w - - 0 20",
+    "best": "Rxd5",
+    "solution": "20.♜xd5! ♜xd5 21.♛xd5+– ✓ White has won a piece, since Black cannot recapture."
+  },
+  {
+    "id": 24,
+    "title": "Lasker – Bogoljubov, Atlantic Ocean 1924",
+    "page": 35,
+    "solutionPage": 226,
+    "fen": "6k1/2p3pp/q3pn2/1pp1p3/4P3/1P1P1P2/rNP2P1P/1Q3RK1 w - - 0 19",
+    "best": "Na4",
+    "solution": "19.♞a4! ✓ The rook is trapped and the c5-pawn is threatened. 19...♜a3 20.♛b2 Lasker played 20.♞xc5± and won after 22 moves, but the text is better. 20...b4 21.♛xe5± Black loses a second pawn."
+  },
+  {
+    "id": 25,
+    "title": "Thomas – Lasker, Nottingham 1936",
+    "page": 36,
+    "solutionPage": 226,
+    "fen": "8/1p3q1k/2p3pp/4P1r1/8/4Q3/PP5P/3R3K b - - 0 38",
+    "best": "Rxe5",
+    "solution": "38...♜xe5! 39.♛xe5 ♛f3† 40.♚g1 ♛xd1† ✓ 41.♚f2 ♛d7µ It is probably a theoretical draw, but that does not change the verdict during a game between humans (0–1, 55 moves)."
+  },
+  {
+    "id": 26,
+    "title": "Capablanca – Watson, Schenectady 1909",
+    "page": 36,
+    "solutionPage": 226,
+    "fen": "r5k1/1b1n2r1/p3n2q/1p1pPRN1/2pP3P/2P3P1/PPBQ4/5R1K w - - 0 30",
+    "best": "Rf6",
+    "solution": "White has a minor piece less, but can more than make up for it with the following double threat: 30.♜f6! ♞xf6 31.♜xf6 ✓ ♛h5 32.♝d1 Not necessary, but a luxury White can afford. 32.♞xe6 and 32.♜xe6 are also winning. 32...♛e8 33.♜xe6+– Black is an exchange up, but since he has no chance against all the pawns and an invasion on the kingside, he resigned now."
+  },
+  {
+    "id": 27,
+    "title": "Capablanca – Schrader, Saint Louis (simul) 1909",
+    "page": 36,
+    "solutionPage": 226,
+    "fen": "r1b2rk1/p2p1p2/2p5/1p2PPqn/1b1p2N1/1B1P3Q/PPP3PP/R4RK1 w - - 0 23",
+    "best": "Qxh5",
+    "solution": "23.♛xh5! The fork on f6 gains a piece. 23...♛xh5 24.♞f6† ♚h8 25.♞xh5+– ✓"
+  },
+  {
+    "id": 28,
+    "title": "Capablanca – Pomeroy, Saint Louis (simul) 1909",
+    "page": 36,
+    "solutionPage": 226,
+    "fen": "r5r1/p1p1k3/3q3B/5p2/4p3/1P6/P1P1QPP1/R4RK1 b - - 0 21",
+    "best": "Rxg2+",
+    "solution": "21...♜xg2†! ✓ White resigned, since he is mated after: 22.♚xg2 ♜g8† Or 22...♛g6†. 23.♚h1 ♛xh6† 24.♛h5 ♛xh5 mate"
+  },
+  {
+    "id": 29,
+    "title": "Capablanca – Carter, Saint Louis (simul) 1909",
+    "page": 36,
+    "solutionPage": 227,
+    "fen": "6rk/p1q2p2/2p1rb1P/1p2pN2/4P1Q1/2PP4/PPB5/2K4R w - - 0 28",
+    "best": "Qg7+",
+    "solution": "28.♛g7†! ♜xg7 29.hxg7† ♚g8 30.♜h8 mate ✓"
+  },
+  {
+    "id": 30,
+    "title": "Capablanca – Marshall, New York 1910",
+    "page": 36,
+    "solutionPage": 227,
+    "fen": "4q1k1/2r3pp/1p6/8/1b2N3/4R1P1/PP3P1P/R5K1 w - - 0 28",
+    "best": "Nf6+",
+    "solution": "28.♞f6†! Black could have resigned here, but continued until move 43. 28...gxf6 29.♜xe8†+– ✓"
+  },
+  {
+    "id": 31,
+    "title": "Capablanca – Piazzini, Buenos Aires 1911",
+    "page": 37,
+    "solutionPage": 227,
+    "fen": "4k3/1bp4r/p7/1p1P4/2P3pN/1P2r1P1/1BP2RPK/8 b - - 0 34",
+    "best": "Rxh4+",
+    "solution": "34...♜xh4†! Black can also start by exchanging on c4. 35.gxh4 g3† 36.♚g1 gxf2† ✓ 37.♚xf2–+ Instead of being an exchange up, Black is a rook up.",
+    "accepted": [
+      "bxc4"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Capablanca – Rasmussen, Copenhagen (simul) 1911",
+    "page": 37,
+    "solutionPage": 227,
+    "fen": "2q4k/5Qp1/4B2p/p1p5/1P6/6PK/r4P1P/8 b - - 0 35",
+    "best": "Rxf2",
+    "solution": "35...♜xf2! Defending against the double threat and getting a queen ending with two healthy pawns and a safe king. 36.♛xf2 ♛xe6†–+ ✓"
+  },
+  {
+    "id": 33,
+    "title": "Capablanca – Randolph, New York 1912",
+    "page": 37,
+    "solutionPage": 227,
+    "fen": "5Rnk/pp1q4/7p/3p2rN/3Pp1Q1/2P5/PP5P/6K1 w - - 0 31",
+    "best": "Qxg5",
+    "solution": "31.♛xg5! 31.♜xg8† ♜xg8 32.♛xg8† is another way to do the same thing. 31...hxg5 32.♜xg8† Black resigned since he will be a piece down: 32...♚xg8 33.♞f6† ♚f7 34.♞xd7+– ✓",
+    "accepted": [
+      "Rxg8+"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Capablanca – Dunkelsbuhler, London (simul) 1913",
+    "page": 37,
+    "solutionPage": 227,
+    "fen": "r1bq2k1/pp3rpp/2n2b2/3p1p2/3P4/BQPB1N2/P4PPP/R3R1K1 w - - 0 15",
+    "best": "Qxd5",
+    "solution": "15.♛xd5!+– Black resigned, as he is mated after: 15...♛xd5 16.♜e8† ♜f8 17.♜xf8 mate ✓"
+  },
+  {
+    "id": 35,
+    "title": "Hodges – Capablanca, New York 1915",
+    "page": 37,
+    "solutionPage": 227,
+    "fen": "2r3k1/pb2bp1p/1p2p1p1/8/q1NPP3/3B4/P3QPPP/3R2K1 b - - 0 24",
+    "best": "Bxe4",
+    "solution": "24...♝xe4! White’s pieces are overloaded and Black won a pawn after: 25.♝xe4 ♜xc4–+ ✓"
+  },
+  {
+    "id": 36,
+    "title": "Capablanca – Michelsen, New York (simul) 1915",
+    "page": 37,
+    "solutionPage": 227,
+    "fen": "6r1/2r1k3/R3p3/p4pPp/1pPK1P2/1P3B1P/P7/8 w - - 0 35",
+    "best": "Rxe6+",
+    "solution": "35.♜xe6†! ♚xe6 36.♝d5† ♚d6 37.♝xg8+– ✓ Black’s rook is unable to fight against the two passed pawns. The final moves were: 37...♜e7 38.c5† ♚c6 39.♝d5† ♚b5 40.g6 1–0"
+  },
+  {
+    "id": 37,
+    "title": "Capablanca – N.N., New York 1918",
+    "page": 38,
+    "solutionPage": 227,
+    "fen": "r4r1k/pppqNppp/3p1B2/4p3/3nP3/3P1b2/PPPQ1PPP/R4RK1 w - - 0 14",
+    "best": "Bxg7+",
+    "solution": "14.♝xg7†! ♚xg7 15.♛g5† ♚h8 16.♛f6 mate ✓"
+  },
+  {
+    "id": 38,
+    "title": "Capablanca – Birch, Glasgow 1919",
+    "page": 38,
+    "solutionPage": 227,
+    "fen": "3r2k1/2p2pp1/p1Q2n1p/7q/8/1P1N2P1/P1P2P2/R3K3 b - - 0 31",
+    "best": "Rxd3",
+    "solution": "31...♜xd3! 31...♛h1†?? 32.♛xh1 would be a terrible blunder. The game move wins a piece after: 32.cxd3 ♛e5† 33.♚d2 ♛xa1–+ ✓"
+  },
+  {
+    "id": 39,
+    "title": "Capablanca – Hadland, Thornton Heath 1919",
+    "page": 38,
+    "solutionPage": 227,
+    "fen": "r1b2rk1/pp3qpp/2p1p3/2Ppb1PP/5B2/3BP3/PP3Q2/2R1K2R w - - 0 21",
+    "best": "Bxh7+",
+    "solution": "21.♝xh7†! ♚h8 Or 21...♚xh7 22.g6†+– ✓ with a fork. 22.♝g6 And White won."
+  },
+  {
+    "id": 40,
+    "title": "Capablanca – Vidmar, London 1922",
+    "page": 38,
+    "solutionPage": 227,
+    "fen": "2r2rk1/pQ1n1pp1/1p2p2p/3p4/P2P4/4P2P/1qB2PP1/2R2RK1 w - - 0 22",
+    "best": "Bh7+",
+    "solution": "22.♝h7†! 22.♛xd7 ♜xc2 is equal. 22...♚xh7 23.♜xc8 ♜xc8 24.♛xc8+– ✓ White is an exchange up."
+  },
+  {
+    "id": 41,
+    "title": "Capablanca – Malowan, New York (simul) 1922",
+    "page": 38,
+    "solutionPage": 228,
+    "fen": "3k4/p1p2prr/1p5N/3PRPP1/b1P5/4B3/P4K2/8 w - - 0 36",
+    "best": "f6",
+    "solution": "36.♞xf7†?! looks like a combination and was played in the game, but Black had 36...♜xf7 37.g6 ♜xf5†! 38.♜xf5 ♜g7 when he collects the g-pawn with a draw. Instead normal moves give two points. A good choice is 36.f6 ♜g6 37.♝f4!+– when Black’s rooks are trapped and he can’t sacrifice the exchange in a good way."
+  },
+  {
+    "id": 42,
+    "title": "Capablanca – N.N., Moscow (simul) 1925",
+    "page": 38,
+    "solutionPage": 228,
+    "fen": "r3k2r/pbp2qb1/1pn1p2p/3nP1pQ/3PNp2/2PB4/PP1N1BPP/R4RK1 w - - 0 17",
+    "best": "Nd6+",
+    "solution": "17.♞d6†! Black resigned due to: 17...cxd6 18.♝g6+– ✓"
+  },
+  {
+    "id": 43,
+    "title": "Capablanca – Mieses, Bad Kissingen 1928",
+    "page": 39,
+    "solutionPage": 228,
+    "fen": "4k3/1r2r1pp/1nR2p2/pp1p4/1N1P2P1/1R2PP2/PP3K1P/8 w - - 0 31",
+    "best": "Rxb6",
+    "solution": "31.♜xb6! Winning a second pawn. 31...axb4 Or 31...♜xb6 32.♞xd5+– ✓ with a fork. 32.♜xb7 ♜xb7 33.♜xb4 1–0 The endgame is hopeless for Black."
+  },
+  {
+    "id": 44,
+    "title": "Capablanca – Vajda, Budapest 1929",
+    "page": 39,
+    "solutionPage": 228,
+    "fen": "7r/1p3pp1/pn1kb2p/3p4/3N1P1P/PP1BP3/3K2P1/2R5 w - - 0 22",
+    "best": "Bxa6",
+    "solution": "22.♝xa6! White wins a pawn due to: 22...bxa6 23.♜c6† ♚e7 24.♜xb6+– ✓"
+  },
+  {
+    "id": 45,
+    "title": "Capablanca – Becker, Karlsbad 1929",
+    "page": 39,
+    "solutionPage": 228,
+    "fen": "r3nrk1/1bp2ppp/pp2p3/3q2N1/1b1PNP2/3B2P1/PP2QP1P/2RR2K1 w - - 0 17",
+    "best": "Nxh7",
+    "solution": "17.♞xh7! f5 Instead 17...♚xh7 can be met by 18.♞f6†+– ✓ with a discovered check, or 18.♞c3†+–. 18.♞hg5 18.♞xf8 fxe4 19.♝c4 is also winning. In the game, Black resigned due to: 18...fxe4 19.♝xe4 The bishop on b7 is doomed. (White could also go for the king with 19.♝c4+–, forcing Black to give up his queen.)"
+  },
+  {
+    "id": 46,
+    "title": "Capablanca – Larrea, Mexico (simul) 1933",
+    "page": 39,
+    "solutionPage": 228,
+    "fen": "r1b1k2r/2qp1ppp/ppnbpn2/8/2PNP3/P1N1BP2/1P4PP/2RQKB1R w - - 0 11",
+    "best": "Ndb5",
+    "solution": "11.♞db5! 11.♞cb5 is the same. 11...axb5 12.♞xb5 ♝g3† Regaining the pawn does little to alleviate the real problems of the black position – his weaknesses on the dark squares (and the b6-pawn) and lack of development. 13.hxg3 ♛xg3† 14.♝f2+– ✓",
+    "accepted": [
+      "Ncb5"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Menchik – Capablanca, Margate 1935",
+    "page": 39,
+    "solutionPage": 228,
+    "fen": "4r1k1/6qp/pp4p1/2pP4/4Pp2/1P6/P1R3PP/4Q2K b - - 0 30",
+    "best": "Rxe4",
+    "solution": "30...♜xe4! 31.♛xe4 ♛a1† ✓ With back-rank mate."
+  },
+  {
+    "id": 48,
+    "title": "Capablanca – Levenfish, Moscow 1935",
+    "page": 39,
+    "solutionPage": 228,
+    "fen": "2bq1r2/4bpk1/4pp1N/7Q/1p1p4/3B4/PP3PPP/R5K1 w - - 0 25",
+    "best": "Nxf7",
+    "solution": "25.♞xf7! ♜xf7 26.♛h7†! ♚f8 27.♛h8 mate ✓"
+  },
+  {
+    "id": 49,
+    "title": "Capablanca – Botvinnik, Moscow 1936",
+    "page": 40,
+    "solutionPage": 228,
+    "fen": "r3r1k1/3b2pp/2p5/p1RpPp2/3Q1P2/1q2P1P1/6BP/R5K1 w - - 0 34",
+    "best": "Rxd5",
+    "solution": "34.♜xd5! White wins a pawn, since 34...cxd5 35.♝xd5†+– ✓ is a fork."
+  },
+  {
+    "id": 50,
+    "title": "Capablanca – Vassaux, Buenos Aires (ol) 1939",
+    "page": 40,
+    "solutionPage": 228,
+    "fen": "r3br1k/pp5p/4B1p1/4NpP1/P2Pn3/q1PQ3R/7P/3R2K1 w - - 0 28",
+    "best": "Rxh7+",
+    "solution": "28.♜xh7†! ♚xh7 29.♛h3† ♚g7 30.♛h6 mate ✓"
+  },
+  {
+    "id": 51,
+    "title": "Alekhine – Petrov, corr. 1902",
+    "page": 40,
+    "solutionPage": 229,
+    "fen": "5rk1/ppp2ppp/6q1/2b1P3/3r4/2N1BQ1b/PP3PPP/R3R1K1 b - - 0 16",
+    "best": "Bxg2",
+    "solution": "16...♝xg2! Highlighting the usefulness of the active d4-rook. 17.♛g3 17.♛xg2 ♜g4–+ ✓ pins the queen. 17...♜g4 ✓ 18.♝xc5 ♜xg3 19.fxg3 ♜e8–+"
+  },
+  {
+    "id": 52,
+    "title": "Viakhirev – Alekhine, corr. 1906",
+    "page": 40,
+    "solutionPage": 229,
+    "fen": "4r2k/ppp3pp/8/1PPb1p2/3P1P1b/P1Q2p1P/7R/R4KBq b - - 0 35",
+    "best": "Qg2+",
+    "solution": "35...♛g2†! 36.♜xg2 fxg2 mate ✓"
+  },
+  {
+    "id": 53,
+    "title": "Blumenfeld – Alekhine, Moscow (2) 1908",
+    "page": 40,
+    "solutionPage": 229,
+    "fen": "3r1b1k/pp4p1/2p1Qp2/5N2/PP2Pp2/2Pq4/5PKP/5R2 b - - 0 31",
+    "best": "f3+",
+    "solution": "31...f3† 32.♚g1 ♛xf1†! 33.♚xf1 ♜d1 mate ✓"
+  },
+  {
+    "id": 54,
+    "title": "Goldfarb – Alekhine, St Petersburg 1909",
+    "page": 40,
+    "solutionPage": 229,
+    "fen": "r1b2rk1/pp4pp/2pb4/3p1pq1/2PP4/1N1BPR2/PPQ3PP/4R1K1 b - - 0 17",
+    "best": "Bxh2+",
+    "solution": "17...♝xh2†! 18.♚xh2 ♛h4† 19.♜h3 ♛xe1µ ✓ Undefended pieces..."
+  },
+  {
+    "id": 55,
+    "title": "Alekhine – Lyubimov, Moscow 1909",
+    "page": 41,
+    "solutionPage": 229,
+    "fen": "q6r/1b4bp/4k1p1/1p2Pn2/2pPp1Q1/2P5/1P1N2PP/2B2RK1 w - - 0 21",
+    "best": "Rxf5",
+    "solution": "White reduces the material deficit from a piece to an exchange with: 21.♜xf5! gxf5 22.♛xg7± ✓ Considering the weak dark squares and exposed king, his position is clearly superior."
+  },
+  {
+    "id": 56,
+    "title": "Alekhine – Izbinsky, St Petersburg 1909",
+    "page": 41,
+    "solutionPage": 229,
+    "fen": "5rk1/1b1p1ppp/1qr1p3/p2pP3/P4P2/Q2B4/1PP3PP/R4R1K w - - 0 19",
+    "best": "Bxh7+",
+    "solution": "19.♝xh7†! Forcing the king to leave the defence of the rook. 19...♚xh7 20.♛xf8+– ✓"
+  },
+  {
+    "id": 57,
+    "title": "Rozanov/Tselikov – Alekhine, Moscow 1915",
+    "page": 41,
+    "solutionPage": 229,
+    "fen": "5r1k/pp4pp/2p5/8/4n3/5NPQ/P3Bq1P/4R2K b - - 0 27",
+    "best": "Qxe1+",
+    "solution": "27...♛xe1†! 27...♜xf3 28.♜f1 ♛xf1†! (28...♛xe2?? 29.♛c8† ♜f8 30.♛xf8 mate) 29.♝xf1 ♞f2† 30.♚g2 ♞xh3 31.♚xf3 ♞g5† is also winning for Black, although it doesn’t look so simple with White’s king active after 32.♚f4 ♞f7 33.♚f5 (one point). 28.♞xe1 ♞f2† 29.♚g2 ♞xh3 30.♞f3 30.♚xh3 ♜e8!–+ ✓ 30...♜xf3 Black could also have achieved a winning position by going for the a-pawn, but this is simple. 31.♝xf3 31.♚xf3 ♞g1†–+ ✓ 31...♞g5–+ ✓ 0–1",
+    "accepted": [
+      "Rxf3"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Leif-Jones – Alekhine, London (simul) 1923",
+    "page": 41,
+    "solutionPage": 229,
+    "fen": "r4rk1/pp2bppp/1qp1p3/4Pb2/Q1P1nB2/2N5/PP1RBPPP/5RK1 w - - 0 15",
+    "best": "Nxe4",
+    "solution": "15.♞xe4! ♝xe4 16.c5 A discovered attack, winning the bishop. 16...♝xc5 17.♛xe4+– ✓"
+  },
+  {
+    "id": 59,
+    "title": "Friedmann – Alekhine, Czechoslovakia (simul) 1925",
+    "page": 41,
+    "solutionPage": 229,
+    "fen": "2r5/pp1bkp1Q/2nbpq2/3p1p2/3P1Pr1/2NBP1N1/PP4PP/2R2RK1 w - - 0 18",
+    "best": "Nxf5+",
+    "solution": "18.♞xf5†! Not 18.♝xf5? ♜h4 (18...♜xg3µ) 19.♞h5 ♛h8 and Black wins a piece. 18...exf5 Instead Alekhine tried 18...♚f8, but White has several ways to win, for instance 19.♞xd6 ♜h4 trapping the queen, but to no avail. 20.♛xf7† ♛xf7 21.♞xf7+– White has won three pawns (1–0, 42 moves). 19.♞xd5†+– ✓ It’s a fork."
+  },
+  {
+    "id": 60,
+    "title": "Alekhine – Yates, Baden-Baden 1925",
+    "page": 41,
+    "solutionPage": 229,
+    "fen": "r1bqr1k1/1p1nbpp1/p1p3p1/3p4/3P1B2/2NBP2P/PP3PP1/2RQ1RK1 w - - 0 15",
+    "best": "Nxd5",
+    "solution": "15.♞xd5! cxd5? Yates avoided this with 15...♝d6, but after 16.♝xd6 ✓ cxd5+– he had no compensation whatsoever for the lost pawn. 16.♝c7+– ✓ The queen is trapped."
+  },
+  {
+    "id": 61,
+    "title": "Vajda – Alekhine, Semmering 1926",
+    "page": 42,
+    "solutionPage": 230,
+    "fen": "3r2k1/q1p1nppp/p3n3/1pb1p3/4P2N/1PP3PP/PBB1QPK1/7R b - - 0 25",
+    "best": "Bxf2",
+    "solution": "25...♝xf2!³ White can’t take back due to: 26.♛xf2? ♛xf2† 27.♚xf2 ♜d2† 28.♚e3 ♜xc2–+ ✓"
+  },
+  {
+    "id": 62,
+    "title": "Grau – Alekhine, San Remo 1930",
+    "page": 42,
+    "solutionPage": 230,
+    "fen": "1Q6/p4pkp/3p2p1/3P4/q7/P3rBbP/6P1/5R1K b - - 0 37",
+    "best": "Rxf3",
+    "solution": "37...♜xf3! 38.gxf3 38.♜xf3 ♛d1† 39.♜f1 ♛xf1 mate ✓ 38...♛c2 ✓ 0–1 There is no defence against the mate."
+  },
+  {
+    "id": 63,
+    "title": "Alekhine – Vasic, Banja Luka (simul) 1931",
+    "page": 42,
+    "solutionPage": 230,
+    "fen": "r1bqk2r/p1pn1pp1/1p2pn1p/8/3P4/B1PB4/P1P1QPPP/R3K1NR w - - 0 10",
+    "best": "Qxe6+",
+    "solution": "10.♛xe6†! fxe6 11.♝g6 mate ✓"
+  },
+  {
+    "id": 64,
+    "title": "Alekhine – Rumjancev, Sarajevo (simul) 1931",
+    "page": 42,
+    "solutionPage": 230,
+    "fen": "r2qk2r/1p1b1pp1/p1pBpn1p/2P1N3/1n1P4/3B4/PPQ2PPP/2KR3R w - - 0 19",
+    "best": "Bg6",
+    "solution": "19.♝g6! fxg6 19...♛a5 avoids mate, but Black is completely lost after 20.♝xf7† ♚d8 followed by any decent queen move. 20.♛xg6 mate ✓"
+  },
+  {
+    "id": 65,
+    "title": "Fink – Alekhine, Pasadena 1932",
+    "page": 42,
+    "solutionPage": 230,
+    "fen": "1r2r1k1/p1pbqppp/Q2b1n2/3p4/P2P4/2P5/1P2BPPP/R1B1KN1R b - - 0 14",
+    "best": "Bb5",
+    "solution": "14...♝b5! 15.axb5 ♛xe2 mate ✓"
+  },
+  {
+    "id": 66,
+    "title": "Alekhine – Jobbahazai, Vienna (simul) 1936",
+    "page": 42,
+    "solutionPage": 230,
+    "fen": "1r4k1/pqp2pbp/2Q2np1/1N2p3/8/1P5P/PBP2PP1/3R2K1 w - - 0 20",
+    "best": "Rd8+",
+    "solution": "20.♜d8†! 20.♛xb7 ♜xb7 21.♝xe5 is also good (White will soon be two pawns up) but only the game move forces resignation. Note that after 20.♛xb7 ♜xb7 White should avoid pinning the bishop with 21.♜d8† ♝f8 22.♝a3 since Black can struggle on with: 22...♞d7! Nevertheless, White gets a rook ending a pawn up that looks winning. 20...♝f8 20...♜xd8 21.♛xb7+– ✓ 21.♛xf6+– ✓",
+    "accepted": [
+      "Qxb7"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "Alekhine – Bruce, Plymouth 1938",
+    "page": 43,
+    "solutionPage": 230,
+    "fen": "rn1qkb1r/pp3p1b/2p1pnpp/4N3/2B4P/6N1/PPPPQPP1/R1B1K2R w - - 0 11",
+    "best": "Nxf7",
+    "solution": "11.♞xf7! Classical destruction of the f7-e6 formation. 11...♚xf7 12.♛xe6† 1–0 Black foresaw 12...♚g7 13.♛f7 mate ✓"
+  },
+  {
+    "id": 68,
+    "title": "Alekhine – Lopo, Estoril (simul) 1940",
+    "page": 43,
+    "solutionPage": 230,
+    "fen": "3n4/2prR1pk/p2r1p1p/1p5P/5P1P/P1B2K2/1PP5/4R3 w - - 0 31",
+    "best": "Bxf6",
+    "solution": "31.♝xf6!± ✓ White wins a pawn since Black cannot take back on f6."
+  },
+  {
+    "id": 69,
+    "title": "Alekhine – Aragao, Estoril (simul) 1940",
+    "page": 43,
+    "solutionPage": 230,
+    "fen": "6r1/1p2R3/p5k1/2p5/4Nr1P/8/PP5P/6K1 b - - 0 36",
+    "best": "Rxe4",
+    "solution": "36...♜xe4! Finishing off a winning position. 37.♜xe4 ♚f5† 38.♚f2 ♚xe4–+ ✓"
+  },
+  {
+    "id": 70,
+    "title": "Alekhine – Salvatierra, Madrid (simul) 1941",
+    "page": 43,
+    "solutionPage": 230,
+    "fen": "r1b2rk1/ppqnbppp/2p1pn2/3p2B1/2PP4/2NBPN2/PPQ2PPP/R3K2R w - - 0 9",
+    "best": "Bxh7+",
+    "solution": "9.♝xh7† ♞xh7 10.♝xe7 ✓ ♜e8 11.♝h4 dxc4± Alekhine was not worried about giving back the pawn, since he gets a strong centre. If he was worried, he could have started with 9.cxd5±, which is equally strong. (1–0, 40 moves)",
+    "accepted": [
+      "cxd5"
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Alekhine – De Cossio, San Sebastian (simul) 1944",
+    "page": 43,
+    "solutionPage": 230,
+    "fen": "r1b1qrk1/pppp1ppp/1bn3n1/3Np1BQ/2B1P3/3P1N2/PPP2PPP/R3K2R w - - 0 9",
+    "best": "Nf6+",
+    "solution": "9.♞f6†! gxf6 10.♝xf6 ✓ 1–0 There is no defence against the mate on g7."
+  },
+  {
+    "id": 72,
+    "title": "Alekhine – Ricondo, Santander (simul) 1945",
+    "page": 43,
+    "solutionPage": 230,
+    "fen": "r2qrbk1/1bp2ppp/p2p1n2/2p2NB1/4P3/2N2Q2/PPP2PPP/R3R1K1 w - - 0 14",
+    "best": "Nh6+",
+    "solution": "14.♞h6†! gxh6 15.♝xf6+– ✓ White checkmates or wins the queen."
+  },
+  {
+    "id": 73,
+    "title": "Euwe – Wiersma, Amsterdam 1920",
+    "page": 44,
+    "solutionPage": 231,
+    "fen": "r4r1k/ppn1NBpp/4b3/4P3/3p1R2/1P6/P1P3PP/R5K1 w - - 0 19",
+    "best": "Ng6+",
+    "solution": "19.♞g6†! hxg6 20.♜h4 mate ✓"
+  },
+  {
+    "id": 74,
+    "title": "Bigelow – Euwe, Bromley 1920",
+    "page": 44,
+    "solutionPage": 231,
+    "fen": "2r2rk1/pp1bnp2/3q1n1Q/3p1P2/4p2N/1BPP4/P1P3PP/R4RK1 b - - 0 18",
+    "best": "Qxh2+",
+    "solution": "18...♛xh2†! Exchanging queens and consolidating the material advantage. 19.♚xh2 ♞g4† 20.♚g3 ♞xh6–+ ✓"
+  },
+  {
+    "id": 75,
+    "title": "Gruber – Euwe, Vienna 1921",
+    "page": 44,
+    "solutionPage": 231,
+    "fen": "5rk1/pbp2ppp/qr6/8/5Q2/1PP5/P4PP1/R1B2RK1 b - - 0 19",
+    "best": "Bxg2",
+    "solution": "19...♝xg2! 20.♚xg2 ♜g6†–+ ✓ Black wins the queen or the rook on f1."
+  },
+  {
+    "id": 76,
+    "title": "Euwe – Bogoljubov, Maehrisch Ostrau 1923",
+    "page": 44,
+    "solutionPage": 231,
+    "fen": "r1b2rk1/pp1p1ppp/2n2n2/q7/2P5/P1N2NP1/3QPKBP/R1B4R b - - 0 13",
+    "best": "Qxc3",
+    "solution": "13...♛xc3! 14.♛xc3 ♞e4† Black wins back his sacrificed piece, leaving him a pawn up. 15.♚f1 ♞xc3³ ✓"
+  },
+  {
+    "id": 77,
+    "title": "Euwe – Davidson, Amsterdam (1) 1924",
+    "page": 44,
+    "solutionPage": 231,
+    "fen": "3Q4/p4pkp/1p3np1/2q5/4p3/4P1N1/PP3PPP/6K1 w - - 0 27",
+    "best": "Qxf6+",
+    "solution": "27.♛xf6†! ♚xf6 28.♞xe4† ♚e5 29.♞xc5 bxc5 ✓ The pawn ending is winning, unless Black gets time to collect the queenside pawns. And he doesn’t after: 30.♚f1 (or 30.f3)"
+  },
+  {
+    "id": 78,
+    "title": "Schelfhout – Euwe, Utrecht 1926",
+    "page": 44,
+    "solutionPage": 231,
+    "fen": "3r4/p2q1pkp/1pn1bnp1/2p1p3/P1N1P3/1PP1Q1PP/5PK1/4RBN1 b - - 0 25",
+    "best": "Nxe4",
+    "solution": "25...♞xe4 26.♛xe4 ♝d5–+ ✓ If White steps out of the pin with 26.♚h2, there are many moves that keep the pawn: 26...f5, 26...♝d5 or even 26...♞f6 27.♞xe5 ♞xe5 28.♛xe5 ♝xb3."
+  },
+  {
+    "id": 79,
+    "title": "Rasmusson – Euwe, London (ol) 1927",
+    "page": 45,
+    "solutionPage": 231,
+    "fen": "2kr4/p1p2ppp/3rb3/8/2P5/1R1BR3/P4PPP/5K2 b - - 0 20",
+    "best": "Rxd3",
+    "solution": "20...♜xd3! 21.♜exd3 ♜xd3 Or 21...♝xc4 first makes no difference. 22.♜xd3 ♝xc4 23.♚e2–+ ✓ An extra pawn in a pawn ending wins, unless there are some special circumstances."
+  },
+  {
+    "id": 80,
+    "title": "Becker – Euwe, The Hague 1928",
+    "page": 45,
+    "solutionPage": 231,
+    "fen": "6k1/3q3p/p1p3pQ/1p1p4/3P2RP/1P3P2/r3r1P1/5R1K b - - 0 31",
+    "best": "Rxg2",
+    "solution": "31...♜xg2! 32.♜xg2 ♛h3† 33.♚g1 ♛xg2 mate ✓ Or 33...♜xg2 mate."
+  },
+  {
+    "id": 81,
+    "title": "Colin – Euwe, Bern 1932",
+    "page": 45,
+    "solutionPage": 231,
+    "fen": "6k1/6pp/p1p3r1/3p4/P2P1Pq1/1R2PR2/2Q1K1P1/7r b - - 0 32",
+    "best": "Qxg2+",
+    "solution": "32...♛xg2† 33.♜f2 ♛xf2†! 34.♚xf2 ♜h2† And Black takes the queen: 35.♚f3 ♜xc2–+ ✓"
+  },
+  {
+    "id": 82,
+    "title": "Van Foreest – Euwe, Netherlands 1932",
+    "page": 45,
+    "solutionPage": 231,
+    "fen": "1r2nrk1/p1p2pp1/4bb1p/3p4/q4B2/P1PB1Q1P/1P2NPP1/1R1R2K1 b - - 0 18",
+    "best": "Rxb2",
+    "solution": "18...♜xb2! 19.♜xb2 ♛xd1†³ ✓ Black has won a pawn."
+  },
+  {
+    "id": 83,
+    "title": "Alekhine – Euwe, Netherlands (23) 1935",
+    "page": 45,
+    "solutionPage": 231,
+    "fen": "5rk1/p4ppp/b3p3/2n1N3/Pp2P3/1P1r4/3N1PPP/R2R2K1 b - - 0 24",
+    "best": "Rxd2",
+    "solution": "24...♜xd2! 25.♜xd2 ♞xb3–+ ✓ The extra pawn is decisive."
+  },
+  {
+    "id": 84,
+    "title": "Euwe – Bogoljubov, Bad Nauheim 1937",
+    "page": 45,
+    "solutionPage": 232,
+    "fen": "2r1r2k/p4pp1/2pBnb1p/q1Pp4/3P4/P2R4/2Q1NPPP/3R2K1 b - - 0 26",
+    "best": "Nxd4",
+    "solution": "26...♞xd4! 26...♝xd4 picks up the pawn, but not the exchange. Black is not clearly winning yet (zero points). 27.♜xd4 ♝xd4 White cannot take in any way due to mate on e1: 28.♜xd4 ♛e1 mate ✓"
+  },
+  {
+    "id": 85,
+    "title": "Cortlever – Euwe, Beverwijk 1941",
+    "page": 46,
+    "solutionPage": 232,
+    "fen": "r1bn1b1r/pp2k1pp/5p2/1B2p3/5B2/5N2/PPP2PPP/2KR3R w - - 0 13",
+    "best": "Nxe5",
+    "solution": "13.♞xe5! ♞e6 13...fxe5 14.♝g5†+– ✓ 14.♞d3!+– ✓ White is not only a pawn up, Black is also far behind in development."
+  },
+  {
+    "id": 86,
+    "title": "Euwe – Grob, Zurich 1947",
+    "page": 46,
+    "solutionPage": 232,
+    "fen": "2r2rk1/5ppp/p1pp4/2p1n1q1/4P2b/1PN4P/PBPRQPP1/R5K1 b - - 0 21",
+    "best": "Nf3+",
+    "solution": "21...♞f3†! Black wins an exchange after: 22.♛xf3 ♛xd2–+ ✓"
+  },
+  {
+    "id": 87,
+    "title": "Van Scheltinga – Euwe, Amsterdam 1948",
+    "page": 46,
+    "solutionPage": 232,
+    "fen": "8/2q3pk/1p2p2p/2n5/2B5/P3PQ2/5PKP/8 w - - 0 38",
+    "best": "Bxe6",
+    "solution": "38.♝xe6! ♞xe6 Keeping the knight and setting up a blockade on the e-file was not realistic, since White has an f-pawn as well. 39.♛f5† Or 39.♛e4†. 39...♚h8 40.♛xe6± ✓ White’s winning chances should be bigger than Black’s drawing chances, although the game ended in a draw."
+  },
+  {
+    "id": 88,
+    "title": "Visser – Euwe, Baarn 1949",
+    "page": 46,
+    "solutionPage": 232,
+    "fen": "r7/3k3p/6p1/N1P2p2/1p2p2P/3bPP2/5KP1/R7 b - - 0 32",
+    "best": "Rxa5",
+    "solution": "32...♜xa5! 33.♜xa5 b3–+ ✓ White loses the rook."
+  },
+  {
+    "id": 89,
+    "title": "Euwe – Cortlever, Amsterdam 1954",
+    "page": 46,
+    "solutionPage": 232,
+    "fen": "4rrk1/pp2p3/2pqP1p1/4Rp1p/P2P1n1P/6Q1/1P3PP1/1N1R2K1 b - - 0 25",
+    "best": "Qxe5",
+    "solution": "25...♛xe5! Removing the defender of the e2-square. 26.dxe5 ♞e2† 27.♚h2 ♞xg3–+ ✓"
+  },
+  {
+    "id": 90,
+    "title": "Euwe – Cintron, Munich (ol) 1958",
+    "page": 46,
+    "solutionPage": 232,
+    "fen": "3r2k1/2q1b2p/ppnpPpp1/2pB4/2P2PPB/PP1R3P/3Q4/6K1 w - - 0 35",
+    "best": "Bxf6",
+    "solution": "35.♝xf6! ♝xf6 36.e7† ♚g7 37.exd8=♛+– ✓ Opposite-coloured bishops normally improve the drawing chances of the player who has sacrificed material, but Black did not sacrifice the exchange here – he lost it. And without active pieces, he cannot create anything on the dark squares. Instead White’s active pieces and advantage in terrain give him an even greater advantage."
+  },
+  {
+    "id": 91,
+    "title": "Alexander – Botvinnik, Nottingham 1936",
+    "page": 47,
+    "solutionPage": 232,
+    "fen": "3r2k1/p1q2pbp/1pn1p1p1/2p5/4P3/4B1P1/PPP1RPBP/2Q4K b - - 0 19",
+    "best": "Bxb2",
+    "solution": "19...♝xb2! 20.♛xb2 ♜d1† 21.♝f1 ♜xf1† 22.♚g2 ♜d1µ ✓ Black has won a pawn (0–1, 35 moves)."
+  },
+  {
+    "id": 92,
+    "title": "Lilienthal – Botvinnik, Moscow 1945",
+    "page": 47,
+    "solutionPage": 232,
+    "fen": "1k6/pp3pp1/rr6/3p2Np/2pPnP2/q1P1P2P/P1R3P1/K1QR4 b - - 0 29",
+    "best": "Nxc3",
+    "solution": "29...♞xc3! 30.♛xa3 30.♜xc3 ♛xa2 mate ✓ 30...♜xa3–+ ✓ (0–1, 37 moves)"
+  },
+  {
+    "id": 93,
+    "title": "Botvinnik – Pachman, Moscow 1947",
+    "page": 47,
+    "solutionPage": 232,
+    "fen": "r3r1k1/ppp2ppp/2nb1q2/6Rn/2BP4/P1NQBP1P/1P3P2/2KR4 b - - 0 17",
+    "best": "Rxe3",
+    "solution": "17...♜xe3! 18.♛xe3 Botvinnik played 18.♜xg7†–+ and resigned after 45 moves. 18...♝f4–+ ✓ There is both a fork and a pin."
+  },
+  {
+    "id": 94,
+    "title": "Botvinnik – Petrosian, Moscow 1966",
+    "page": 47,
+    "solutionPage": 233,
+    "fen": "7k/p6p/6p1/2b2b2/2P5/2R1pBP1/P2rR1KP/8 b - - 0 34",
+    "best": "Be4",
+    "solution": "34...♝e4 White resigned. 35.♝xe4 35.♜xd2 exd2–+ ✓ and the pawn queens, or 35.♜cxe3 ♝xe3 36.♜xd2 ♝xf3† 37.♚xf3 ♝xd2 ✓ and Black is winning. 35...♜xe2†–+ ✓ The bishop will have to sacrifice itself for the e-pawn."
+  },
+  {
+    "id": 95,
+    "title": "Larsen – Botvinnik, Leiden 1970",
+    "page": 47,
+    "solutionPage": 233,
+    "fen": "3q3k/1pp3pp/5p2/1P6/4PQ2/3B2P1/1r3b1P/R6K w - - 0 37",
+    "best": "Qxc7",
+    "solution": "37.♛xc7!+– ✓ White wins two pawns due to the back-rank mate (1–0, 47 moves). 37.e5 also looks promising, as it opens up for an attack against h7, but 37...♜d2! 38.♛f5 g6 39.♛xf6† ♛xf6 40.exf6+– limits White’s advantage to only a winning endgame.",
+    "accepted": [
+      "e5"
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Smyslov – Govbinder, Moscow 1967",
+    "page": 47,
+    "solutionPage": 233,
+    "fen": "r4rk1/p3qpp1/2p2n2/3pb2p/3Q2B1/1PN1P3/PB3PPP/2R2RK1 w - - 0 16",
+    "best": "Nxd5",
+    "solution": "16.♞xd5! Threatening the queen with check. 16...cxd5 17.♛xe5 ♛xe5 18.♝xe5+– ✓ White has won a pawn with a dominant position (1–0, 24 moves)."
+  },
+  {
+    "id": 97,
+    "title": "Shenreder – Tal, Riga 1951",
+    "page": 48,
+    "solutionPage": 233,
+    "fen": "r4rk1/pp1b3p/2p4q/3p1p2/3P2n1/2NBP1PR/PP3PK1/R2Q4 b - - 0 17",
+    "best": "Qxh3+",
+    "solution": "17...♛xh3†! 18.♚xh3 ♞xf2† 19.♚g2 ♞xd1 20.♜xd1–+ ✓ It’s an exchange and a pawn."
+  },
+  {
+    "id": 98,
+    "title": "Tal – Tringov, Munich (ol) 1958",
+    "page": 48,
+    "solutionPage": 233,
+    "fen": "r3kr2/1p1b1pp1/p1n1p2p/8/4q3/1N6/PPP1BKPP/R2Q1R2 w - - 0 17",
+    "best": "Qxd7+",
+    "solution": "17.♛xd7†! ♚xd7 18.♞c5† ♚e7 19.♞xe4+– ✓"
+  },
+  {
+    "id": 99,
+    "title": "Rossetto – Tal, Portoroz 1958",
+    "page": 48,
+    "solutionPage": 233,
+    "fen": "4r1k1/5p1p/2Qb2p1/3P4/6Pn/2N1B2P/1P3P1q/3R1K2 b - - 0 39",
+    "best": "Rxe3",
+    "solution": "39...♜xe3! 40.fxe3 ♛g2† 41.♚e1 ♞f3 mate ✓"
+  },
+  {
+    "id": 100,
+    "title": "Tal – Benko, Amsterdam 1964",
+    "page": 48,
+    "solutionPage": 233,
+    "fen": "r1b1k2r/1p3pp1/p3pn2/2p1q1N1/8/1B2P3/PPP1Q2P/2KR3R w - - 0 19",
+    "best": "Rd8+",
+    "solution": "19.♜d8†! ♚e7 The point is 19...♚xd8 20.♞xf7† ♚e7 21.♞xe5+– ✓. 20.♜xh8+– ✓ The game finished with: 20...♛xg5 21.♛d2 1–0"
   }
 ]
