@@ -20,6 +20,7 @@ $('#previous').onclick=()=>{if(index>0){index--;selected=null;render()}};
 $('#next').onclick=()=>{if(index<exercises.length-1){index++;selected=null;render()}};
 $('#retry').onclick=()=>{const id=exercises[index].id;delete results[id];delete drafts[id];selected=null;render();$('#answer').focus()};
 function updateReviewControls(){
+ const navigation=$('#previous').closest('.arrows'),panel=$('#review-controls');navigation.parentElement.classList.add('board-column');if(navigation.nextElementSibling!==panel)navigation.after(panel);
  const active=!!results[exercises[index].id];$('#review-controls').hidden=!active;if(!active)return;
  const c=review.chess,h=c.history({verbose:true});$('#review-undo').disabled=!h.length;$('#review-redo').disabled=!review.future.length;$('#review-reset').disabled=!h.length&&!review.future.length;
  const first=Number(exercises[index].fen.split(' ')[5]),start=exercises[index].fen.split(' ')[1]==='w'?0:1;
