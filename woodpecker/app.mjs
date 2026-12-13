@@ -2,7 +2,7 @@ import {ReviewBoard} from './review.mjs?v=20261210-review';
 import {parseMove} from './logic.mjs?v=20261210';
 import {Chess} from './chess.js';
 import {gradeMove} from './logic.mjs?v=20261210';
-import {resultsWorkbook} from './xlsx.mjs?v=20261210';
+import {resultsWorkbook} from './xlsx.mjs?v=20261213-422';
 const $=s=>document.querySelector(s),key='picchio-woodpecker-1-10-v1';
 let exercises=[],results={},drafts={},index=0,loadedExerciseCount=10,selected=null,storageAvailable=true,review=null,reviewId=null;
 try{const saved=JSON.parse(localStorage.getItem(key)||'{}');results=saved.results||{};drafts=saved.drafts||{};index=Number.isInteger(saved.index)?saved.index:0;loadedExerciseCount=saved.exerciseCount||10}catch{storageAvailable=false}
@@ -42,4 +42,4 @@ $('#board').onclick=event=>{
  $('#answer').value=m.san;drafts[e.id]=m.san;selected=null;drawBoard();save();message.textContent='Mossa selezionata: premi “Conferma risposta” per vedere la soluzione.';
 };
 $('#excel').onclick=()=>{const bytes=resultsWorkbook(exercises,results),url=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})),a=document.createElement('a');a.href=url;a.download='Picchio_Esiti.xlsx';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000)};
-try{const response=await fetch('./woodpecker/exercises.json?v=20261210-222');if(!response.ok)throw Error('Impossibile caricare gli esercizi.');exercises=await response.json();if(loadedExerciseCount===10&&exercises.length>10&&index<10&&exercises.slice(0,10).every(e=>results[e.id]?.status))index=10;loadedExerciseCount=exercises.length;index=Math.max(0,Math.min(index,exercises.length-1));$('#excel').disabled=false;render()}catch(error){$('#game').textContent='Caricamento non riuscito';$('#message').textContent=error.message+' Ricarica la pagina.'}
+try{const response=await fetch('./woodpecker/exercises.json?v=20261213-422');if(!response.ok)throw Error('Impossibile caricare gli esercizi.');exercises=await response.json();if(loadedExerciseCount===10&&exercises.length>10&&index<10&&exercises.slice(0,10).every(e=>results[e.id]?.status))index=10;loadedExerciseCount=exercises.length;index=Math.max(0,Math.min(index,exercises.length-1));$('#excel').disabled=false;render()}catch(error){$('#game').textContent='Caricamento non riuscito';$('#message').textContent=error.message+' Ricarica la pagina.'}
