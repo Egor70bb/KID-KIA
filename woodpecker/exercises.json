@@ -4304,7 +4304,7 @@
     "title": "Felderhof – Euwe, The Hague/Leiden/Scheveningen 1933",
     "page": 110,
     "solutionPage": 277,
-    "fen": "1r2kb1r/p2n1ppp/2Q1pn2/8/3R4/2B5/qPP1NPPP/2KR4 b - - 0 16",
+    "fen": "1r2kb1r/p2n1ppp/2Q1pn2/8/3R4/2B5/qPP1NPPP/2KR4 b k - 0 16",
     "best": "Ba3",
     "solution": "White has dangerous threats against the uncastled black king, so Black gives up a piece to get to safety, and then continue with his own attack. 16...♝a3! 17.bxa3 The best move. In the game, White was too kind with 17.♛a4?, as there was no reason to allow Black to keep the piece with 17...♝xb2+–. Also bad is 17.♜xd7? ♝xb2†! 18.♝xb2 ♛xb2†–+ ✓ when White does not win anything on d7, since his king will obstruct the d-file. 17...0–0!µ ✓ Black has a promising attack with threats such as ...♜fc8 and ...♛xa3†."
   },
@@ -4358,7 +4358,7 @@
     "title": "Alekhine – Euwe, Netherlands (6) 1937",
     "page": 111,
     "solutionPage": 278,
-    "fen": "rnbqkbnr/p4ppp/2p5/1p6/2BpP3/2N2N2/PP3PPP/R1BQK2R w - - 0 7",
+    "fen": "rnbqkbnr/p4ppp/2p5/1p6/2BpP3/2N2N2/PP3PPP/R1BQK2R w K - 0 7",
     "best": "Nxb5",
     "solution": "7.♞xb5! ♝a6 7...cxb5 8.♝d5+– ✓ 8.♛b3!+– 8.♛xd4 ♛xd4 9.♞fxd4 is also good enough – Black can’t take on b5 due to the same reason as before, but White should avoid 8.♞a3? ♝xa3 9.♝xa6 ♝b4+–. In the game, he is ready to rescue the knight. 8...♝xb5 Euwe played: 8...♛e7 9.0–0 (1–0, 23 moves) 9.♝xf7† ♚d7 ✓ The black king is a decisive factor – no more moves are needed."
   },
@@ -5541,7 +5541,7 @@
     "title": "Barcza – Tal, Tallinn 1971",
     "page": 133,
     "solutionPage": 294,
-    "fen": "r1bq1rk1/ppp1npbp/3p2p1/4p3/3nP3/3PBNP1/PPPQNPBP/R3K2R b - - 0 9",
+    "fen": "r1bq1rk1/ppp1npbp/3p2p1/4p3/3nP3/3PBNP1/PPPQNPBP/R3K2R b K - 0 9",
     "best": "Bh3",
     "solution": "9...♝h3! 10.♞fxd4 10.0–0 allows the most resistance: 10...♞xf3† 11.♝xf3 ♝xf1µ But 10.♝xh3 ♞xf3† 11.♚f1 ♞xd2†–+ ✓ offers no resistance. 10...♝xg2 11.♜g1 exd4–+ ✓ Black has won a piece (0–1, 23 moves)."
   },
@@ -6736,7 +6736,7 @@
     "title": "Fischer – Beach, Poughkeepsie 1963",
     "page": 154,
     "solutionPage": 311,
-    "fen": "1r2k2r/p5bp/4p1p1/q2pn3/1p2N1P1/6QP/PPP5/1KBR3R w - - 0 21",
+    "fen": "1r2k2r/p5bp/4p1p1/q2pn3/1p2N1P1/6QP/PPP5/1KBR3R w k - 0 21",
     "best": "Bh6",
     "solution": "21.♝h6! Undermining the centralized knight. 21.♞d6†?! ♚d7 (21...♚e7? 22.♝h6+–) 22.♝h6? (22.♝f4 ♚xd6 23.♜he1²) This does not work due to: 22...♝xh6 23.♛xe5 ♛c7µ 21...♛c7 a) 21...0–0 22.♝xg7 ♚xg7 23.♛xe5†–+ ✓; b) 21...♝xh6 22.♞f6† (22.♛xe5 0–0 23.♞f6† ♜xf6 24.♛xb8†+– should also be good enough – full point.) 22...♚f7 23.♛xe5+– ✓ With a killing attack on the exposed king. 22.♞d6†! ✓ There are options. 22.♞c5+– and 22.♝xg7 ♛xg7 23.♞c5+– also give full points. 22...♚d8 22...♛xd6 23.♝xg7+– 23.♝xg7 23.♜he1+– 23...♛xd6 23...♛xg7 24.♛xe5+– 24.♛xe5+–"
   },
@@ -7133,7 +7133,7 @@
     "title": "Salov – Karpov, Wijk aan Zee 1998",
     "page": 161,
     "solutionPage": 317,
-    "fen": "4k2r/1r3ppp/Qnq1p3/4p3/1P6/R5P1/3N1P1P/R5K1 w - - 0 27",
+    "fen": "4k2r/1r3ppp/Qnq1p3/4p3/1P6/R5P1/3N1P1P/R5K1 w k - 0 27",
     "best": "Nc4",
     "solution": "27.♞c4! Black is too late with his development. The white knight uses the immobility of the black queen and knight to head for a5, b6 or d6, whichever has the deadliest effect. 27...♜b8 Three alternatives: a) 27...♛c7 28.♛xb7 (or 28.♞d6†+–) 28...♛xb7 29.♞d6†+– ✓; b) 27...♛xc4 28.♛xb7+– ✓; c) 27...0–0 28.♞a5+– ✓ 28.♞xb6 0–0 Black also has options here: 28...♛xb6 29.♛xb6 ♜xb6 30.♜a8†+– ✓ and 28...♜xb6 29.♛a8†+– ✓. 29.♞c4+– ✓ (1–0, 32 moves) 29.♞a8+– is more convoluted, but should work as well."
   },
@@ -7631,7 +7631,7 @@
     "title": "Loginov – Khalifman, St Petersburg 1996",
     "page": 170,
     "solutionPage": 324,
-    "fen": "5r1k/1p6/3Nb2b/1P5p/7q/4P2P/1R2QP2/rB2K2R b - - 0 31",
+    "fen": "5r1k/1p6/3Nb2b/1P5p/7q/4P2P/1R2QP2/rB2K2R b K - 0 31",
     "best": "Ba2",
     "solution": "Black has a great position, but there is only one crushing continuation. 31...♝a2! 32.0–0 32.♜xa2 ♜xb1†–+ ✓ 32...♝d5 Or the computer preference 32...♛xh3–+ or something else. 33.♝g6 ♛g5† 0–1"
   },
